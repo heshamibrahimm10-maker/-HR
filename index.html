@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-pal="navy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>من جوه ال HR · CV و LinkedIn</title>
+<meta name="claude:search" content="A free career tool page with two services: an ATS-friendly CV builder that rewrites an uploaded CV with AI and downloads it as Word and PDF, and a LinkedIn profile writer shown on a mock profile with copy buttons. Arabic-first, with an English switch, in a light premium style with a photo of the presenter and a stamp emblem. Also called a resume builder or CV maker.">
+<meta name="description" content="CV يعدّي من ال ATS وبروفايل LinkedIn يتشاف. خدمة مجانية من HR Mastermind.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800;900&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/settings.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap topin">
+    <a class="me" href="#top"><span class="tile" id="brandTile"></span><span class="wmk" dir="rtl"><b>من جوّه ال <i>HR</i></b><small dir="ltr">by HR Mastermind</small></span></a>
+    <div class="tright"><button id="langBtn" class="lang" type="button"></button></div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap heroin">
+    <div class="htxt">
+            <p class="kick" data-t="heroKicker"></p>
+      <h1 data-t="heroTitle"></h1>
+      <p class="lead" data-t="heroText"></p>
+      <div class="hbtns"><a href="#tools" class="btn red" data-go="cv" data-t="goCv"></a><a href="#tools" class="btn ghost" data-go="li" data-t="goLi"></a></div>
+    </div>
+    <div class="hart" aria-hidden="true">
+      <div class="cvpaper"><i class="l w60 c"></i><i class="l w40 c"></i><i class="h"></i><i class="l"></i><i class="l w90"></i><i class="h"></i><i class="l w70"></i><i class="l w80"></i><i class="l w50"></i><i class="h"></i><i class="l w90"></i><i class="l w60"></i><i class="h"></i><i class="l w80"></i><i class="l w40"></i></div>
+      <div class="score"><b>92</b><small>ATS</small></div>
+      <div class="chip"><span class="dot"></span>Word · PDF</div>
+      <i class="stamp"></i>
+    </div>
+  </div>
+  <div class="wrap">
+    <ol class="how"><li><b>1</b><span data-t="how1"></span></li><li><b>2</b><span data-t="how2"></span></li><li><b>3</b><span data-t="how3"></span></li></ol>
+  </div>
+</section>
+
+<section class="who">
+  <div class="wrap whoin">
+    <img src="assets/hesham-mic.jpg" alt="Hesham Ibrahim" class="whoimg" width="880" height="1100" loading="lazy">
+    <div><p class="wk" data-t="whoK"></p><h2>Hesham Ibrahim <small>· HR Mastermind</small></h2><p data-t="whoT"></p></div>
+    <i class="wsig" aria-hidden="true"></i>
+  </div>
+</section>
+
+<main id="tools" class="tools">
+  <div class="wrap">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tabCv" data-tab="cv" data-t="tabCv"></button>
+      <button role="tab" id="tabRv" data-tab="rv" data-t="tabRv"></button>
+      <button role="tab" id="tabLi" data-tab="li" data-t="tabLi"></button>
+    </div>
+
+    <!-- CV -->
+    <section id="pCv" class="panel">
+      <div id="cvStart" class="card">
+        <div class="seg" id="cvSrc">
+          <button data-src="upload" data-t="srcUpload"></button><button data-src="paste" data-t="srcPaste"></button><button data-src="scratch" data-t="srcScratch"></button>
+        </div>
+        <label class="drop" id="cvDrop"><input type="file" id="cvFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico">⇪</span><b data-t="drop"></b><small id="cvFileName" data-t="dropHint"></small></label>
+        <textarea id="cvPaste" rows="8" hidden></textarea>
+        <div class="modew" id="cvModeW"><span data-t="mode"></span><div class="seg sm" id="cvMode"><button data-mode="rewrite" data-t="modeRewrite"></button><button data-mode="format" data-t="modeFormat"></button></div></div>
+        <div class="opts">
+          <label><span data-t="lang"></span><select id="cvLang"></select><input id="cvLangOther" hidden></label>
+          <label><span data-t="target"></span><input id="cvTarget"></label>
+        </div>
+        <button class="btn red big" id="cvGo" type="button" data-t="makeCv"></button>
+        <p class="status" id="cvStatus" hidden><i class="spin"></i><span></span></p>
+        <p class="err" id="cvErr" hidden></p>
+      </div>
+
+      <div id="cvOut" hidden>
+        <div class="bar">
+          <button class="btn ink" id="dlWord" type="button"><span class="fi">W</span><span data-t="dlWord"></span></button>
+          <button class="btn line" id="dlPdf" type="button"><span class="fi">PDF</span><span data-t="dlPdf"></span></button>
+          <div class="seg sm" id="cvView"><button data-view="preview" data-t="preview"></button><button data-view="edit" data-t="edit"></button></div>
+          <button class="btn txt" id="cvRestart" type="button" data-t="restart"></button>
+        </div>
+        <p class="note" id="dlNote" hidden></p>
+        <div class="outgrid">
+          <div class="sheetwrap" id="sheetWrap"><div class="sheet" id="sheet"></div></div>
+          <form class="editor" id="editor" hidden onsubmit="return false"></form>
+          <aside class="side">
+            <div class="card chat" id="chatCard">
+              <h3 data-t="chatT"></h3>
+              <p class="chatsub" data-t="chatSub"></p>
+              <div class="chatlog" id="chatLog" aria-live="polite"></div>
+              <div class="chatchips" id="chatChips"></div>
+              <div class="chatin"><textarea id="chatIn" rows="2"></textarea><button class="btn ink" id="chatGo" type="button" data-t="chatSend"></button></div>
+            </div>
+            <div class="card notes" id="notesCard" hidden><h3 data-t="notesT"></h3><ul id="notes"></ul></div>
+            <div class="card ats"><i class="mini" aria-hidden="true"></i><p data-t="atsOk"></p></div>
+            <button class="btn red" id="cvImprove" type="button" hidden data-t="improve"></button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review -->
+    <section id="pRv" class="panel" hidden>
+      <div id="rvStart" class="card">
+        <p class="pintro" data-t="rvIntro"></p>
+        <div class="seg" id="rvSrc"><button data-src="upload" data-t="srcUpload"></button><button data-src="paste" data-t="srcPaste"></button></div>
+        <label class="drop" id="rvDrop"><input type="file" id="rvFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico">⇪</span><b data-t="drop"></b><small id="rvFileName" data-t="dropHint"></small></label>
+        <textarea id="rvPaste" rows="8" hidden></textarea>
+        <div class="opts one"><label><span data-t="target"></span><input id="rvTarget"></label></div>
+        <button class="btn red big" id="rvGo" type="button" data-t="makeRv"></button>
+        <p class="status" id="rvStatus" hidden><i class="spin"></i><span></span></p>
+        <p class="err" id="rvErr" hidden></p>
+      </div>
+      <div id="rvOut" hidden></div>
+    </section>
+
+    <!-- LinkedIn -->
+    <section id="pLi" class="panel" hidden>
+      <div id="liStart" class="card">
+        <div class="seg" id="liSrc">
+          <button data-src="cv" data-t="srcFromCv"></button><button data-src="upload" data-t="srcUpload"></button><button data-src="paste" data-t="srcPaste"></button>
+        </div>
+        <label class="drop" id="liDrop"><input type="file" id="liFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico">⇪</span><b data-t="dropLi"></b><small id="liFileName" data-t="dropLiHint"></small></label>
+        <textarea id="liPaste" rows="8" hidden></textarea>
+        <div class="opts">
+          <label><span data-t="langLi"></span><select id="liLang"></select><input id="liLangOther" hidden></label>
+          <label><span data-t="target"></span><input id="liTarget"></label>
+        </div>
+        <button class="btn red big" id="liGo" type="button" data-t="makeLi"></button>
+        <p class="status" id="liStatus" hidden><i class="spin"></i><span></span></p>
+        <p class="err" id="liErr" hidden></p>
+      </div>
+      <div id="liOut" hidden>
+        <p class="intro" data-t="liIntro"></p>
+        <div class="ligrid">
+          <div class="phone" id="liMock"></div>
+          <aside class="side">
+            <div class="card" id="liHelp"></div>
+            <div class="card notes" id="liTipsCard" hidden><h3 data-t="tipsT"></h3><ul id="liTips"></ul></div>
+            <button class="btn txt" id="liRestart" type="button" data-t="restart"></button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<section class="share" id="share">
+  <div class="wrap shin">
+    <div><h2 data-t="shareT"></h2><p data-t="shareText"></p>
+      <div class="linkrow"><input id="shareUrl" readonly aria-label="link"><button class="btn paper" id="copyUrl" type="button" data-t="copy"></button></div>
+    </div>
+    <div class="msgs" id="msgs"></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap footin">
+    <i class="sig" aria-hidden="true"></i>
+    <div><p><b>Hesham Ibrahim</b> · HR Mastermind</p><p class="tag">Designing People. Building Careers.</p><p class="pv" data-t="foot"></p><p class="hash"><bdi dir="rtl" lang="ar">#من_جوه_HR</bdi></p></div>
+    <i class="fstamp" aria-hidden="true"></i>
+  </div>
+</footer>
+<div class="toast" id="toast" hidden></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/prompts.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/export.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
