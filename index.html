@@ -9,6 +9,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800;900&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#13213F">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <style>
 @font-face{font-family:AlexLatin;font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/alexandria/v6/UMBXrPdDqW66y0Y2usFeai3dAw.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2122}
 
@@ -325,6 +330,22 @@ html[lang=en] .share h2{font-family:Fraunces,Georgia,serif;font-weight:600}
 .chatin textarea{min-height:64px;font-size:15px}
 .chatin .btn{width:100%;justify-content:center}
 
+/* install button */
+.lang.inst{width:auto;padding:0 14px;font-size:13.5px;gap:6px;display:inline-flex;align-items:center}
+.tright{display:flex;gap:8px;align-items:center}
+
+/* star rating */
+.rate h3{font-size:17px;margin:0 0 8px}
+.rate .stars{display:flex;gap:4px;direction:ltr;justify-content:flex-start}
+.rate .stars button{font-size:30px;line-height:1;background:none;border:0;cursor:pointer;color:#D9D3C7;padding:2px;transition:transform .12s,color .12s}
+.rate .stars button:hover{transform:scale(1.12)}
+.rate .stars button.on{color:var(--acc)}
+.rate .rmore{display:grid;gap:8px;margin-top:10px}
+.rate textarea{min-height:56px;font-size:14.5px}
+.rate .rsend{width:100%;justify-content:center}
+.rthanks{margin:0;font-weight:600;color:var(--ink2)}
+#rvOut .rate{margin-top:16px}
+
 </style>
 <script>
 /* ===== SETTINGS: settings =====
@@ -332,9 +353,9 @@ html[lang=en] .share h2{font-family:Fraunces,Georgia,serif;font-weight:600}
    SHARE_URL: the link people open, e.g. https://heshamibrahimm10-maker.github.io/cv/
    SUPABASE_ANON_KEY: leave empty (only needed if "Verify JWT" stays on for the function) */
 window.SETTINGS = {
-  API_URL: "",
-  SHARE_URL: "",
-  SUPABASE_ANON_KEY: ''
+  API_URL: "https://ellkdileofqnzqcgyibd.supabase.co/functions/v1/cv-ai",
+  SHARE_URL: "https://heshamibrahimm10-maker.github.io/-HR/",
+  SUPABASE_ANON_KEY: ""
 };
 </script>
 </head>
@@ -342,7 +363,7 @@ window.SETTINGS = {
 <header class="top">
   <div class="wrap topin">
     <a class="me" href="#top"><span class="tile" id="brandTile"></span><span class="wmk" dir="rtl"><b>من جوّه ال <i>HR</i></b><small dir="ltr">by HR Mastermind</small></span></a>
-    <div class="tright"><button id="langBtn" class="lang" type="button"></button></div>
+    <div class="tright"><button id="installBtn" class="lang inst" type="button" hidden><span aria-hidden="true">&#8595;</span><span data-t="install"></span></button><button id="langBtn" class="lang" type="button"></button></div>
   </div>
 </header>
 
@@ -419,6 +440,7 @@ window.SETTINGS = {
               <div class="chatchips" id="chatChips"></div>
               <div class="chatin"><textarea id="chatIn" rows="2"></textarea><button class="btn ink" id="chatGo" type="button" data-t="chatSend"></button></div>
             </div>
+            <div class="card rate" id="rateCv" data-svc="cv"></div>
             <div class="card notes" id="notesCard" hidden><h3 data-t="notesT"></h3><ul id="notes"></ul></div>
             <div class="card ats"><i class="mini" aria-hidden="true"></i><p data-t="atsOk"></p></div>
             <button class="btn red" id="cvImprove" type="button" hidden data-t="improve"></button>
@@ -465,6 +487,7 @@ window.SETTINGS = {
           <aside class="side">
             <div class="card" id="liHelp"></div>
             <div class="card notes" id="liTipsCard" hidden><h3 data-t="tipsT"></h3><ul id="liTips"></ul></div>
+            <div class="card rate" id="rateLi" data-svc="linkedin"></div>
             <button class="btn txt" id="liRestart" type="button" data-t="restart"></button>
           </aside>
         </div>
@@ -473,14 +496,6 @@ window.SETTINGS = {
   </div>
 </main>
 
-<section class="share" id="share">
-  <div class="wrap shin">
-    <div><h2 data-t="shareT"></h2><p data-t="shareText"></p>
-      <div class="linkrow"><input id="shareUrl" readonly aria-label="link"><button class="btn paper" id="copyUrl" type="button" data-t="copy"></button></div>
-    </div>
-    <div class="msgs" id="msgs"></div>
-  </div>
-</section>
 
 <footer class="foot">
   <div class="wrap footin">
@@ -530,6 +545,8 @@ window.I18N = {
     chatT: 'عايز تعدّل حاجة؟', chatSub: 'اكتبلي اللي عايزه، وأنا أعدّل ال CV وتنزّله تاني.', chatSend: 'ابعت', chatPh: 'مثلا: خلّي ال summary أقصر، أو ضيف إني مسكت تيم من 5',
     chatWait: 'بعدّل ال CV…', chatDone: 'عدّلته. تقدر تنزّله Word أو PDF.', chatErr: 'معرفتش أعدّل دلوقتي. جرّب تاني.', chatYou: 'إنت', chatMe: 'من جوّه ال HR',
     chatChips: ['خلّيه صفحة واحدة', 'قوّي ال summary', 'رتّب ال skills حسب الوظيفة', 'ترجمه عربي'],
+    install: 'نزّل الأبلكيشن', installIos: 'عشان تنزّله على الآيفون: دوس زرار المشاركة في Safari، وبعدين «Add to Home Screen».',
+    rateT: 'الخدمة دي فادتك قد إيه؟', ratePh: 'عايز تقول حاجة؟ (اختياري)', rateSend: 'ابعت التقييم', rateThanks: 'شكرا! تقييمك بيفرق معانا.',
     notesT: 'عشان ال CV يبقى أقوى',
     dlWord: 'نزّل Word', dlPdf: 'نزّل PDF', edit: 'عدّل', preview: 'المعاينة', restart: 'ابدأ من جديد',
     saved: 'اتحفظ', declined: 'اتلغى التحميل',
@@ -597,6 +614,8 @@ window.I18N = {
     chatT: 'Want to change something?', chatSub: 'Tell me what to change. I update the CV and you download it again.', chatSend: 'Send', chatPh: 'e.g. make the summary shorter, or add that I led a team of 5',
     chatWait: 'Updating your CV…', chatDone: 'Done. You can download it again as Word or PDF.', chatErr: 'I could not update it right now. Please try again.', chatYou: 'You', chatMe: 'من جوّه ال HR',
     chatChips: ['Fit it on one page', 'Make the summary stronger', 'Order skills for the job', 'Translate to Arabic'],
+    install: 'Install the app', installIos: 'To install on iPhone: tap Share in Safari, then «Add to Home Screen».',
+    rateT: 'How useful was this?', ratePh: 'Anything to add? (optional)', rateSend: 'Send rating', rateThanks: 'Thank you! Your rating helps.',
     notesT: 'To make your CV stronger',
     dlWord: 'Download Word', dlPdf: 'Download PDF', edit: 'Edit', preview: 'Preview', restart: 'Start again',
     saved: 'Saved', declined: 'Download cancelled',
@@ -930,6 +949,12 @@ ${request}
     post({ task: 'visit' }).catch(() => {});
   }
 
+  /* Anonymous star rating after a finished service. */
+  function rate(service, stars, comment) {
+    if (!SETTINGS.API_URL) return Promise.resolve(true);
+    return post({ task: 'rate', service, stars, comment }).catch(() => true);
+  }
+
   /* task: 'cv' | 'review' | 'linkedin' | 'revise'. Returns parsed JSON. */
   async function ask(task, { source, images, language, target, uiLang, mode, layoutHints, cv, request, history }) {
     if (SETTINGS.API_URL) {
@@ -968,7 +993,7 @@ ${request}
     return true;
   }
 
-  window.Engine = { readFile, ask, save, need, pdfImages, post, visit, fileUrl };
+  window.Engine = { readFile, ask, save, need, pdfImages, post, visit, fileUrl, rate };
 })();
 
 </script>
@@ -1162,6 +1187,31 @@ async function copy(text, btn) {
   if (btn) { const o = btn.textContent; btn.textContent = T('copied'); setTimeout(() => btn.textContent = o, 1500); } else toast(T('copied'));
 }
 
+
+/* ---------- star rating after each service ---------- */
+const rated = (() => { try { return JSON.parse(sessionStorage.getItem('mg.rated') || '{}'); } catch (e) { return {}; } })();
+function rateHtml(svc) {
+  if (rated[svc]) return `<p class="rthanks">${esc(T('rateThanks'))}</p>`;
+  return `<h3>${esc(T('rateT'))}</h3><div class="stars" role="radiogroup">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="${n}">&#9733;</button>`).join('')}</div><div class="rmore" hidden><textarea maxlength="500" rows="2" placeholder="${esc(T('ratePh'))}"></textarea><button class="btn ink rsend" type="button">${esc(T('rateSend'))}</button></div>`;
+}
+function renderRate(el) { if (el) { el.innerHTML = rateHtml(el.dataset.svc); delete el.dataset.stars; } }
+document.addEventListener('click', async e => {
+  const box = e.target.closest('.rate'); if (!box) return;
+  const star = e.target.closest('[data-star]');
+  if (star) {
+    const n = +star.dataset.star; box.dataset.stars = n;
+    box.querySelectorAll('[data-star]').forEach(b => b.classList.toggle('on', +b.dataset.star <= n));
+    box.querySelector('.rmore').hidden = false; return;
+  }
+  if (e.target.closest('.rsend') && box.dataset.stars) {
+    const svc = box.dataset.svc;
+    e.target.disabled = true;
+    await Engine.rate(svc, +box.dataset.stars, box.querySelector('textarea').value.trim());
+    rated[svc] = true; try { sessionStorage.setItem('mg.rated', JSON.stringify(rated)); } catch (_) {}
+    renderRate(box);
+  }
+});
+
 /* ---------- language ---------- */
 function fillLangSelect(sel, other) {
   const v = sel.value;
@@ -1181,7 +1231,6 @@ function applyLang() {
   if (S.cvFile) $('cvFileName').textContent = S.cvFile.name;
   if (S.liFile) $('liFileName').textContent = S.liFile.name;
   if (S.rvFile) $('rvFileName').textContent = S.rvFile.name;
-  renderShare();
   renderLogos();
   if (S.view === 'edit' && S.cv) buildEditor();
   if (S.cv) renderChat();
@@ -1269,8 +1318,9 @@ function busy(prefix, on, phase) {
 }
 function fail(prefix, e) {
   busy(prefix, false);
+  if (e && e.code === 'cancel') return;
   const code = e && e.code;
-  const msg = code === 'read' ? T('errRead') : (code === 'no_ai' || code === 'not_granted') ? T('errNoAi') : (e && e.message && code === 'limit') ? e.message : T('errAi');
+  const msg = code === 'read' ? T('errRead') : (code === 'no_ai' || code === 'not_granted') ? T('errNoAi') : (e && e.message && (code === 'limit' || code === 'paused' || code === 'off')) ? e.message : T('errAi');
   const el = $(prefix + 'Err'); el.textContent = msg; el.hidden = false;
   console.error(e);
 }
@@ -1315,6 +1365,7 @@ function showCv(view) {
   $('cvImprove').hidden = !S.scratch;
   renderCv();
   renderChat();
+  renderRate($('rateCv'));
   if (view === 'edit') buildEditor();
 }
 document.querySelectorAll('#cvView button').forEach(b => b.onclick = () => showCv(b.dataset.view));
@@ -1368,7 +1419,8 @@ async function sendChat() {
     persist(); renderCv(); if (S.view === 'edit') buildEditor();
   } catch (e) {
     console.error(e); S.chat.pop();
-    S.chat.push({ role: 'ai', text: e && e.code === 'limit' ? (e.message || T('chatErr')) : T('chatErr') });
+    if (e && e.code === 'cancel') { S.chat.pop(); $('chatIn').value = text; renderChat(); go.disabled = false; $('chatIn').disabled = false; sendChat.busy = false; return; }
+    S.chat.push({ role: 'ai', text: e && ['limit', 'paused', 'off'].includes(e.code) ? (e.message || T('chatErr')) : T('chatErr') });
   }
   renderChat(); persist();
   go.disabled = false; $('chatIn').disabled = false; sendChat.busy = false;
@@ -1381,7 +1433,7 @@ $('cvImprove').onclick = async () => {
   try {
     const cv = await Engine.ask('cv', { source: cvAsText(S.cv), language: langOf('cv'), target: $('cvTarget').value.trim(), uiLang: S.lang, mode: S.mode });
     S.cv = cv; S.chat = []; S.scratch = false; S.liSrc = 'cv'; persist(); showCv('preview');
-  } catch (e) { console.error(e); toast(T('errAi')); }
+  } catch (e) { console.error(e); if (!e || e.code !== 'cancel') toast(T('errAi')); }
   b.disabled = false; b.textContent = o;
 };
 
@@ -1444,6 +1496,7 @@ function renderRv() {
   if ((R.keywords_missing || []).length) h += `<div class="card"><h3 style="font-size:17px;margin-bottom:10px">${esc(T('kwT'))}</h3><div class="kw">${R.keywords_missing.map(k => `<span>${esc(k)}</span>`).join('')}</div></div>`;
   if ((R.ats_issues || []).filter(Boolean).length) h += `<div class="card notes"><h3>${esc(T('atsIssT'))}</h3><ul>${li(R.ats_issues)}</ul></div>`;
   h += `<div class="rvact">${S.rvSource ? `<button class="btn red" type="button" data-fix="rewrite">${esc(T('fixIt'))}</button><button class="btn ink" type="button" data-fix="format">${esc(T('formatIt'))}</button>` : ''}<button class="btn txt" type="button" data-fix="again">${esc(T('rvAgain'))}</button></div>`;
+  h += `<div class="card rate" data-svc="review">${rateHtml('review')}</div>`;
   $('rvOut').innerHTML = h;
 }
 $('rvOut').addEventListener('click', async e => {
@@ -1509,6 +1562,7 @@ function renderLi() {
   renderLiHelp();
   const tips = (L.tips || []).filter(Boolean);
   $('liTipsCard').hidden = !tips.length; $('liTips').innerHTML = tips.map(t => `<li>${esc(t)}</li>`).join('');
+  renderRate($('rateLi'));
 }
 function renderLiHelp() {
   const k = S.liSel, [title, why] = T('li')[k];
@@ -1531,15 +1585,7 @@ $('liHelp').addEventListener('click', e => {
   copy(txt, e.target);
 });
 
-/* ---------- share ---------- */
-const PLANNED = 'https://heshamibrahimm10-maker.github.io/cv/';
-const shareUrl = () => SETTINGS.SHARE_URL || (/github\.io$/.test(location.hostname) ? location.origin + location.pathname : PLANNED);
-function renderShare() {
-  $('shareUrl').value = shareUrl();
-  $('msgs').innerHTML = T('msgs').map(([n, m], i) => `<div class="msg" dir="${/[\u0600-\u06FF]/.test(m) ? 'rtl' : 'ltr'}"><b>${esc(n)}</b><p>${m.split('{link}').map(esc).join(`<bdi dir="ltr">${esc(shareUrl())}</bdi>`)}</p><button class="btn paper" type="button" data-m="${i}">${esc(T('copy'))}</button></div>`).join('');
-}
-$('copyUrl').onclick = e => copy(shareUrl(), e.currentTarget);
-$('msgs').addEventListener('click', e => { const i = e.target.dataset.m; if (i == null) return; copy(T('msgs')[+i][1].replace('{link}', shareUrl()), e.target); });
+
 
 /* ---------- start ---------- */
 setPal(S.pal);
@@ -1549,6 +1595,18 @@ setTab(S.tab);
 if (S.cv) showCv(S.scratch ? 'edit' : 'preview');
 if (S.li) renderLi();
 if (S.rv) renderRv();
+/* ---------- install as an app ---------- */
+let installEvt = null;
+const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; $('installBtn').hidden = false; });
+window.addEventListener('appinstalled', () => { $('installBtn').hidden = true; installEvt = null; });
+if (isIos && !standalone && !window.claude) $('installBtn').hidden = false;
+$('installBtn').onclick = async () => {
+  if (installEvt) { installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; $('installBtn').hidden = true; return; }
+  if (isIos) { const t = $('toast'); t.textContent = T('installIos'); t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, 7000); }
+};
+if ('serviceWorker' in navigator && location.protocol === 'https:' && !window.claude) navigator.serviceWorker.register('sw.js').catch(() => {});
 hot?.ready?.(() => {});
 Engine.visit();
 }

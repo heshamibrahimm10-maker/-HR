@@ -11,9 +11,9 @@
    SHARE_URL: the link people open, e.g. https://heshamibrahimm10-maker.github.io/cv/
    SUPABASE_ANON_KEY: leave empty (only needed if "Verify JWT" stays on for the function) */
 window.SETTINGS = {
-  API_URL: "",
-  SHARE_URL: "",
-  SUPABASE_ANON_KEY: ''
+  API_URL: "https://ellkdileofqnzqcgyibd.supabase.co/functions/v1/cv-ai",
+  SHARE_URL: "https://heshamibrahimm10-maker.github.io/-HR/",
+  SUPABASE_ANON_KEY: ""
 };
 </script>
 <style>
@@ -38,6 +38,23 @@ table{width:100%;border-collapse:collapse;font-size:14.5px}
 th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:600;font-size:13px}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .err{color:#B5523F;font-weight:600}.hide{display:none}
+.msgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}.msg{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:8px;background:#FCFAF6}
+.msg b{font-size:13px;color:var(--mute)}.msg p{margin:0;white-space:pre-wrap;font-size:14.5px}.msg button{justify-self:start;padding:8px 14px;font-size:14px}
+@media(max-width:760px){.msgs{grid-template-columns:1fr}}
+.filt{margin-bottom:6px}.filt input#q{flex:2}.filt select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+.filt label{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--mute)}.filt input[type=date]{min-width:0;flex:none;padding:9px 10px}
+.bad{color:#B5523F;font-weight:600}
+.rt{display:grid;grid-template-columns:280px 1fr;gap:26px}.rt b.n{font-size:44px;display:block;line-height:1.1}.rt h3{margin:0 0 10px;font-size:16px}
+.bar{display:grid;grid-template-columns:42px 1fr 34px;gap:8px;align-items:center;font-size:13.5px;margin-top:6px}.bar i{display:block;height:8px;border-radius:9px;background:var(--acc)}.bar em{display:block;height:8px;border-radius:9px;background:#EEE8DD;overflow:hidden}
+.cm{border-bottom:1px solid var(--line);padding:9px 0;font-size:14.5px}.cm small{color:var(--mute);display:block;font-size:12.5px}.cm .st{color:var(--acc);letter-spacing:1px}
+@media(max-width:760px){.rt{grid-template-columns:1fr}}
+.ctl{display:grid;gap:16px}.grid2{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.sw{display:flex;align-items:center;gap:10px;font-weight:600;cursor:pointer}.sw input{display:none}
+.sw span{width:44px;height:26px;border-radius:99px;background:#D9D3C7;position:relative;flex:none;transition:.2s}
+.sw span::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.sw input:checked+span{background:var(--ink)}.sw input:checked+span::after{left:21px}
+.sw.big b{font-size:18px}.lim label,.full{display:grid;gap:6px;font-size:14px;color:var(--mute);flex:1;min-width:220px}.full input,.lim input{width:100%}
+@media(max-width:760px){.grid2{grid-template-columns:1fr 1fr}}.good{color:#2E7D5B;font-weight:600}
 .note{color:var(--mute);font-size:13.5px;margin-top:10px}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.hidem{display:none}table{font-size:13.5px}th,td{padding:8px 5px}}
 </style></head><body><div class="wrap">
@@ -45,18 +62,53 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 
 <div class="card" id="login"><div class="row"><input id="key" type="password" placeholder="Admin key (the ADMIN_KEY you set in Supabase)" autocomplete="current-password"><button id="go" type="button">Open</button></div><p class="err hide" id="err"></p></div>
 
-<div class="card"><div class="row"><input id="link" readonly><button id="copy" type="button">Copy link</button></div><p class="note">This is the link you send people.</p></div>
+
 
 <div id="data" class="hide">
+  <h2>Share</h2>
+  <div class="card"><div class="row"><input id="link" readonly><button id="copy" type="button">Copy link</button></div><p class="note">This is the link you send people. Ready messages:</p><div class="msgs" id="msgs"></div></div>
+  <h2>Control</h2>
+  <div class="card ctl">
+    <label class="sw big"><input type="checkbox" id="s_enabled"><span></span><b>Service is on</b></label>
+    <div class="grid2">
+      <label class="sw"><input type="checkbox" id="s_cv_on"><span></span>Make CV</label>
+      <label class="sw"><input type="checkbox" id="s_review_on"><span></span>CV review</label>
+      <label class="sw"><input type="checkbox" id="s_linkedin_on"><span></span>LinkedIn profile</label>
+      <label class="sw"><input type="checkbox" id="s_revise_on"><span></span>Edit chat</label>
+    </div>
+    <div class="row lim">
+      <label>Limit per person per day <input type="number" id="s_per_person" min="0" max="1000" placeholder="No limit"></label>
+      <label>Limit for everyone per day <input type="number" id="s_daily_cap" min="0" max="100000" placeholder="No limit"></label>
+    </div>
+    <label class="full">Message people see when the service is off <input id="s_paused_message" maxlength="300" placeholder="Leave empty for the standard message"></label>
+    <div class="row"><button id="save" type="button">Save</button><span class="note" id="saved"></span></div>
+  </div>
   <div class="grid" id="kpis"></div>
+  <h2>Ratings</h2>
+  <div class="card rt"><div class="rtl"><b class="n" id="avg">–</b><span id="avgSub" class="note"></span><div id="dist"></div></div><div class="rtr"><h3>Latest comments</h3><div id="comments"></div></div></div>
+  <h2>Recent uses</h2>
+  <div class="card">
+    <div class="row filt">
+      <input id="q" placeholder="Search the job people applied for">
+      <select id="svc"><option value="">All services</option><option value="cv">CV</option><option value="review">Review</option><option value="linkedin">LinkedIn</option><option value="revise">Edit</option></select>
+      <label>From <input type="date" id="from"></label><label>To <input type="date" id="to"></label>
+      <button id="csv" type="button">Download Excel (CSV)</button>
+    </div>
+    <p class="note" id="count"></p>
+    <div style="overflow-x:auto"><table><thead><tr><th>Date and time</th><th>Service</th><th>Applying for</th><th>Result</th></tr></thead><tbody id="people"></tbody></table></div>
+  </div>
   <h2>Last 30 days</h2>
-  <div class="card" style="padding:6px 14px;overflow-x:auto"><table><thead><tr><th>Day</th><th class="num">Visits</th><th class="num">People</th><th class="num">CVs</th><th class="num">Reviews</th><th class="num">LinkedIn</th><th class="num">Edits</th><th class="num hidem">Failed</th><th class="num hidem">AI cost $</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <div class="card" style="padding:6px 14px;overflow-x:auto"><table><thead><tr><th>Day</th><th class="num">Visits</th><th class="num">People</th><th class="num">CVs</th><th class="num">Reviews</th><th class="num">LinkedIn</th><th class="num">Edits</th><th class="num hidem">Failed</th><th class="num hidem">AI busy</th></tr></thead><tbody id="rows"></tbody></table></div>
   <p class="note" id="setup"></p>
 </div>
 </div>
 <script>
 const $ = id => document.getElementById(id);
 const link = SETTINGS.SHARE_URL || location.href.replace(/admin\.html.*$/, '');
+const MSGS = [["شكر", "شكرًا إنك تواصلت معايا. ابعت ال CV بتاعك على اللينك ده، هيطلعلك نسخة جاهزة تعدّي من ال ATS، Word و PDF، ومعاها كلام بروفايل ال LinkedIn كله، ببلاش:\n{link}\nبالتوفيق."], ["بالتوفيق", "خدمة مجانية تظبطلك ال CV بشكل تقرأه أنظمة التوظيف، وتنزّله Word و PDF، وتكتبلك بروفايل LinkedIn كامل. جرّبها من هنا:\n{link}\nبالتوفيق في الخطوة الجاية."], ["Thank you", "Thank you for reaching out. Upload your CV here and get a clean ATS-ready version in Word and PDF, plus your full LinkedIn profile text, free:\n{link}\nBest of luck!"], ["Best of luck", "Best of luck with your job search! This free tool rewrites your CV to pass ATS systems, gives you Word and PDF files, and writes your LinkedIn profile:\n{link}"]];
+document.getElementById('msgs').innerHTML = MSGS.map(([n, m], i) => `<div class="msg" dir="${/[\u0600-\u06FF]/.test(m) ? 'rtl' : 'ltr'}"><b>${n}</b><p></p><button type="button" class="line" data-m="${i}">Copy</button></div>`).join('');
+document.querySelectorAll('#msgs .msg p').forEach((el, i) => { el.textContent = MSGS[i][1].replace('{link}', link); });
+document.getElementById('msgs').addEventListener('click', async e => { const i = e.target.dataset.m; if (i == null) return; const t = MSGS[+i][1].replace('{link}', link); try { await navigator.clipboard.writeText(t); } catch (_) {} e.target.textContent = 'Copied'; setTimeout(() => e.target.textContent = 'Copy', 1500); });
 $('link').value = link;
 $('copy').onclick = async () => { try { await navigator.clipboard.writeText(link); } catch (e) { $('link').select(); document.execCommand('copy'); } $('copy').textContent = 'Copied'; setTimeout(() => $('copy').textContent = 'Copy link', 1500); };
 $('key').value = localStorage.getItem('mg.admin') || '';
@@ -74,15 +126,64 @@ async function load() {
     const s = j.result, today = new Date().toISOString().slice(0, 10);
     const t = s.days.find(d => d.day === today) || {}, w = s.days.filter(d => d.day >= new Date(Date.now() - 6 * 864e5).toISOString().slice(0, 10));
     $('kpis').innerHTML =
-      kpi('Visits today', t.visit || 0, `${sum(w, 'visit')} this week`) +
+      kpi('People today', t.people || 0, `${s.people30} people in 30 days · ${t.visit || 0} visits today`) +
       kpi('CVs made today', t.cv || 0, `${sum(w, 'cv')} this week · ${s.allTime.cv} all time`) +
       kpi('Reviews · LinkedIn today', `${t.review || 0} · ${t.linkedin || 0}`, `${sum(w, 'review')} · ${sum(w, 'linkedin')} this week`) +
-      kpi('AI cost today', '$' + (t.cost || 0).toFixed(2), `$${sum(w, 'cost').toFixed(2)} this week`);
-    $('rows').innerHTML = s.days.map(d => `<tr><td>${d.day}</td><td class="num">${d.visit}</td><td class="num">${d.people}</td><td class="num">${d.cv}</td><td class="num">${d.review}</td><td class="num">${d.linkedin}</td><td class="num">${d.revise}</td><td class="num hidem">${d.failed}</td><td class="num hidem">${d.cost.toFixed(2)}</td></tr>`).join('') || '<tr><td colspan="9">No visits yet.</td></tr>';
-    $('setup').textContent = `Model: ${s.model} · Limit: ${s.perPerson} AI uses per person per day, ${s.dailyCap} for everyone. Cost is an estimate from token counts.`;
+      kpi('Edits today', t.revise || 0, `${sum(w, 'revise')} this week · ${t.busy || 0} hit the free AI limit today`);
+    $('rows').innerHTML = s.days.map(d => `<tr><td>${d.day}</td><td class="num">${d.visit}</td><td class="num">${d.people}</td><td class="num">${d.cv}</td><td class="num">${d.review}</td><td class="num">${d.linkedin}</td><td class="num">${d.revise}</td><td class="num hidem">${d.failed}</td><td class="num hidem">${d.busy || 0}</td></tr>`).join('') || '<tr><td colspan="8">No visits yet.</td></tr>';
+    $('setup').textContent = `AI model: ${s.model} (Google Gemini, free). No CV text and no names are saved.`;
+    USES = s.uses || []; renderPeople();
+    const R = s.ratings || [], n = R.length, avg = n ? R.reduce((a, r) => a + r.stars, 0) / n : 0;
+    $('avg').textContent = n ? avg.toFixed(1) + ' ★' : 'No ratings yet';
+    $('avgSub').textContent = n ? `from ${n} ratings` : '';
+    $('dist').innerHTML = [5, 4, 3, 2, 1].map(st => { const c = R.filter(r => r.stars === st).length; return `<div class="bar"><span>${st} ★</span><em><i style="width:${n ? c / n * 100 : 0}%"></i></em><span>${c}</span></div>`; }).join('');
+    const cms = R.filter(r => r.comment).slice(0, 20);
+    $('comments').innerHTML = cms.map(r => `<div class="cm"><span class="st">${'★'.repeat(r.stars)}</span> ${esc(r.comment)}<small>${esc(SVC[r.service] || r.service)} · ${esc(when(r.created_at))}</small></div>`).join('') || '<p class="note">No comments yet.</p>';
+    loadSettings().catch(e => { $('saved').textContent = 'Could not load the switches: ' + e.message; });
     $('data').classList.remove('hide'); $('login').classList.add('hide');
   } catch (e) { $('err').textContent = e.message === 'Wrong admin key' ? 'Wrong admin key.' : 'Could not load: ' + e.message; $('err').classList.remove('hide'); $('login').classList.remove('hide'); }
 }
+const SVC = { cv: 'CV', review: 'Review', linkedin: 'LinkedIn', revise: 'Edit' };
+let USES = [];
+const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const when = iso => { const d = new Date(iso); return d.toLocaleDateString('en-GB') + ' ' + d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); };
+function filtered() {
+  const q = $('q').value.trim().toLowerCase(), svc = $('svc').value, from = $('from').value, to = $('to').value;
+  return USES.filter(u => {
+    const day = (u.created_at || '').slice(0, 10);
+    if (svc && u.task !== svc) return false;
+    if (from && day < from) return false;
+    if (to && day > to) return false;
+    if (q && !String(u.target || '').toLowerCase().includes(q)) return false;
+    return true;
+  });
+}
+function renderPeople() {
+  const list = filtered();
+  $('count').textContent = `${list.length} uses in the last 90 days`;
+  $('people').innerHTML = list.slice(0, 1000).map(u => `<tr><td>${esc(when(u.created_at))}</td><td>${esc(SVC[u.task] || u.task)}</td><td>${esc(u.target)}</td><td class="${u.ok ? 'good' : 'bad'}">${u.ok ? 'Done' : 'Failed'}</td></tr>`).join('') || '<tr><td colspan="4">No uses yet.</td></tr>';
+}
+['q', 'svc', 'from', 'to'].forEach(id => $(id).addEventListener('input', renderPeople));
+$('csv').onclick = () => {
+  const cell = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const rows = [['Date and time', 'Service', 'Applying for', 'Result']]
+    .concat(filtered().map(u => [when(u.created_at), SVC[u.task] || u.task, u.target, u.ok ? 'Done' : 'Failed']));
+  const blob = new Blob(['\ufeff' + rows.map(r => r.map(cell).join(',')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'CV site uses.csv'; document.body.appendChild(a); a.click(); a.remove();
+};
+const KEYS = ['enabled', 'cv_on', 'review_on', 'linkedin_on', 'revise_on', 'per_person', 'daily_cap', 'paused_message'];
+const api = (body) => fetch(SETTINGS.API_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-admin-key': $('key').value.trim() }, body: JSON.stringify(body) }).then(async r => { const j = await r.json(); if (!r.ok) throw new Error(j.error || 'Error'); return j.result; });
+function showSettings(v) {
+  KEYS.forEach(k => { const el = $('s_' + k); if (el.type === 'checkbox') el.checked = !!v[k]; else el.value = v[k] ? v[k] : ''; });
+}
+async function loadSettings() { showSettings(await api({ task: 'settings' })); }
+$('save').onclick = async () => {
+  const v = {}; KEYS.forEach(k => { const el = $('s_' + k); v[k] = el.type === 'checkbox' ? el.checked : el.value; });
+  $('save').disabled = true; $('saved').textContent = 'Saving…';
+  try { showSettings(await api({ task: 'save_settings', settings: v })); $('saved').textContent = 'Saved. It works now on the site.'; }
+  catch (e) { $('saved').textContent = 'Could not save: ' + e.message; }
+  $('save').disabled = false;
+};
 $('go').onclick = load; $('refresh').onclick = load;
 $('key').addEventListener('keydown', e => { if (e.key === 'Enter') load(); });
 if ($('key').value) load();
