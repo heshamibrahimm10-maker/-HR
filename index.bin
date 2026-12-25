@@ -6,9 +6,28 @@
 <title>من جوه ال HR · CV و LinkedIn</title>
 <meta name="claude:search" content="A free career tool page with two services: an ATS-friendly CV builder that rewrites an uploaded CV with AI and downloads it as Word and PDF, and a LinkedIn profile writer shown on a mock profile with copy buttons. Arabic-first, with an English switch, in a light premium style with a photo of the presenter and a stamp emblem. Also called a resume builder or CV maker.">
 <meta name="description" content="CV يعدّي من ال ATS وبروفايل LinkedIn يتشاف. خدمة مجانية من HR Mastermind.">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="من جوه ال HR">
+<meta property="og:title" content="من جوه ال HR · CV &amp; LinkedIn مجانًا">
+<meta property="og:description" content="CV يعدّي من ال ATS، تقييم لل CV، وبروفايل LinkedIn كامل. ببلاش. Free ATS CV, CV review and LinkedIn profile.">
+<meta property="og:url" content="https://heshamibrahimm10-maker.github.io/-HR/">
+<meta property="og:image" content="https://heshamibrahimm10-maker.github.io/-HR/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="من جوه ال HR · Free ATS CV, CV review and LinkedIn">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="من جوه ال HR · CV &amp; LinkedIn مجانًا">
+<meta name="twitter:description" content="Free ATS CV, CV review and LinkedIn profile. ببلاش.">
+<meta name="twitter:image" content="https://heshamibrahimm10-maker.github.io/-HR/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800;900&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#13213F">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <style>
 @font-face{font-family:AlexLatin;font-style:normal;font-weight:100 900;font-display:swap;src:url(https://fonts.gstatic.com/s/alexandria/v6/UMBXrPdDqW66y0Y2usFeai3dAw.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2122}
 
@@ -167,22 +186,31 @@ textarea:focus,input:focus,select:focus{outline:none;border-color:var(--acc);box
 .sheet{background:#fff;color:#000;border-radius:6px;box-shadow:0 20px 40px -20px color-mix(in srgb,var(--ink) 40%,transparent);container-type:inline-size;padding:5.4cqw 5.4cqw 6cqw}
 
 /* the CV page (same look as Word and PDF) */
-.cvdoc{font-family:Carlito,Calibri,"IBM Plex Sans Arabic",sans-serif;color:#000;font-size:clamp(11px,1.78cqw,15px);line-height:1.3}
-.cvdoc.rtl{font-family:"IBM Plex Sans Arabic",Arial,sans-serif;line-height:1.5}
-.cvdoc h1{font-size:2.05em;text-align:center;font-weight:700;letter-spacing:.01em;margin:0 0 .15em;font-family:inherit;line-height:1.2}
-.cvdoc .ttl{text-align:center;margin:0 0 .2em;font-size:1.1em}
-.cvdoc .ct{text-align:center;margin:0 0 .5em;font-size:.92em;overflow-wrap:anywhere}
-.cvdoc .ct span,.cvdoc .rl span{padding:0 .25em}
-.cvdoc h3{font-size:1.1em;font-weight:700;text-transform:uppercase;border-bottom:1px solid #000;padding-bottom:.1em;margin:1em 0 .4em;letter-spacing:.02em;font-family:inherit;line-height:1.3}
+.cvdoc{font-family:Carlito,Calibri,"IBM Plex Sans Arabic",sans-serif;color:#222;font-size:clamp(11px,1.78cqw,15px);line-height:1.32}
+.cvdoc.rtl{font-family:"IBM Plex Sans Arabic",Arial,sans-serif;line-height:1.55}
+.cvdoc header{border-bottom:2px solid #1F2A44;padding-bottom:.55em;margin-bottom:.2em}
+.cvdoc h1{font-size:2.15em;font-weight:700;color:#1F2A44;margin:0;font-family:inherit;line-height:1.15;letter-spacing:-.005em}
+.cvdoc .ttl{margin:.15em 0 .3em;font-size:1em;font-weight:700;color:#8A6A34;text-transform:uppercase;letter-spacing:.1em}
+.cvdoc.rtl .ttl{text-transform:none;letter-spacing:0}
+.cvdoc .ct{margin:0;font-size:.9em;color:#4A5161;overflow-wrap:anywhere}
+.cvdoc .ct span,.cvdoc .sk span,.cvdoc li span{color:#8A6A34;padding:0 .3em}
+.cvdoc h3{font-size:1em;font-weight:700;color:#1F2A44;text-transform:uppercase;border-bottom:1px solid #C9CED8;padding-bottom:.2em;margin:1.15em 0 .45em;letter-spacing:.12em;font-family:inherit;line-height:1.3}
 .cvdoc.rtl h3{text-transform:none;letter-spacing:0}
 .cvdoc p{margin:0 0 .25em}
 .cvdoc .sm{text-align:justify}
-.cvdoc .row{display:flex;justify-content:space-between;gap:1em;margin-top:.6em;align-items:baseline}
-.cvdoc .dt{font-style:italic;white-space:nowrap;margin:0}
-.cvdoc.rtl .dt{font-style:normal}
-.cvdoc .rl{margin:0}
-.cvdoc ul{margin:.15em 0 .2em;padding-inline-start:1.35em}
-.cvdoc li{margin:0 0 .12em}
+.cvdoc.rtl .sm{text-align:right}
+.cvdoc .sk b{color:#1F2A44}
+.cvdoc .row{display:flex;justify-content:space-between;gap:1em;margin-top:.7em;align-items:baseline}
+.cvdoc .rl{margin:0;color:#1F2A44;font-size:1.05em}
+.cvdoc .dt{white-space:nowrap;margin:0;color:#4A5161;font-size:.9em}
+.cvdoc .co{color:#8A6A34;margin:.05em 0 .2em;font-size:.95em}
+.cvdoc ul{margin:.15em 0 .2em;padding:0;list-style:none}
+.cvdoc li{margin:0 0 .14em;position:relative;padding-left:1.15em}
+.cvdoc li::before{content:"•";position:absolute;left:.15em;top:0;color:#8A6A34}
+.cvdoc.rtl li{padding-left:0;padding-right:1.15em}
+.cvdoc.rtl li::before{left:auto;right:.15em}
+.cvdoc.rtl h1{letter-spacing:0;line-height:1.45}
+.cvdoc.rtl .ttl{margin-top:.25em}
 .cvdoc.print{padding:56px 57px 60px;font-size:14px;width:794px}
 
 /* editor */
@@ -325,6 +353,215 @@ html[lang=en] .share h2{font-family:Fraunces,Georgia,serif;font-weight:600}
 .chatin textarea{min-height:64px;font-size:15px}
 .chatin .btn{width:100%;justify-content:center}
 
+/* install button */
+.lang.inst{width:auto;padding:0 14px;font-size:13.5px;gap:6px;display:inline-flex;align-items:center}
+.tright{display:flex;gap:8px;align-items:center}
+
+/* star rating */
+.rate h3{font-size:17px;margin:0 0 8px}
+.rate .stars{display:flex;gap:4px;direction:ltr;justify-content:flex-start}
+.rate .stars button{font-size:30px;line-height:1;background:none;border:0;cursor:pointer;color:#D9D3C7;padding:2px;transition:transform .12s,color .12s}
+.rate .stars button:hover{transform:scale(1.12)}
+.rate .stars button.on{color:var(--acc)}
+.rate .rmore{display:grid;gap:8px;margin-top:10px}
+.rate textarea{min-height:56px;font-size:14.5px}
+.rate .rsend{width:100%;justify-content:center}
+.rthanks{margin:0;font-weight:600;color:var(--ink2)}
+#rvOut .rate{margin-top:16px}
+
+/* make it stronger + other languages */
+.boost h3,.alt h3{font-size:17px;margin:0 0 4px}
+.boost h4{font-size:13.5px;margin:12px 0 6px;color:var(--ink2)}
+.bchips{display:flex;flex-wrap:wrap;gap:6px}
+.bchip{cursor:pointer}.bchip input{display:none}
+.bchip span{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 11px;font-size:13px;color:var(--ink)}
+.bchip input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bchip input:checked+span::before{content:"✓ "}
+.blang{display:grid;grid-template-columns:1fr 130px;gap:6px;margin-bottom:6px}
+.blang input,.blang select,.bq input{min-height:40px;font-size:14px;padding:8px 10px}
+.bq{display:grid;gap:4px;font-size:13.5px;color:var(--ink2);margin-bottom:8px}
+.bbtns{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+.alt .altgo{width:100%;justify-content:center;margin-top:8px}
+.altrow{display:flex;align-items:center;gap:8px;margin-top:8px}.altrow b{flex:1;font-size:14px}
+.btn.sm{padding:7px 12px;font-size:13px;min-height:0}
+
+/* LinkedIn: every section + cover image */
+.libanner{margin-top:22px}
+.bnwrap{border-radius:12px;overflow:hidden;border:1px solid var(--line);margin:10px 0 12px;line-height:0}
+.bnwrap canvas{width:100%;height:auto;display:block}
+.bnctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.bnctl .seg{margin:0}
+.bnname{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--ink2)}
+.bnedit{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.bnedit input{min-height:40px;font-size:14px;padding:8px 10px}
+.lialltitle{margin:26px 4px 10px;font-size:19px}
+.liall{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.licard h4{margin:0 0 8px;font-size:15px}
+.licard pre{white-space:pre-wrap;font:inherit;font-size:14px;line-height:1.55;margin:0;background:var(--bg2,#F6F4EF);border-radius:10px;padding:10px 12px;max-height:260px;overflow:auto}
+.licard pre.long{max-height:340px}
+.licbtns{display:flex;gap:8px;justify-content:flex-end;margin-top:10px;flex-wrap:wrap}
+.lidates,.lisub{margin:0 0 6px;font-size:13px;color:var(--ink2)}
+.licard .chips{margin-bottom:8px}
+.shortbtns{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+@media (max-width:620px){.bnedit{grid-template-columns:1fr}.liall{grid-template-columns:1fr}}
+.bnname input{width:18px;height:18px;min-height:0;padding:0;margin:0;flex:0 0 auto;accent-color:var(--ink)}
+.bnname{cursor:pointer;white-space:nowrap}
+.licard .cnt{text-align:start}
+[dir=rtl] .licard .cnt{text-align:right}
+
+/* ================= simpler, calmer flow (home choices + one step per screen) ================= */
+body.inflow .hero,body.inflow .who{display:none}
+.hero.home{padding:clamp(34px,7vw,78px) 0 clamp(30px,5vw,54px);text-align:center}
+.hero.home .wrap{max-width:860px}
+.hero.home .kick{margin-bottom:18px}
+.hero.home h1{font-size:clamp(30px,5.4vw,56px);margin:0 auto 12px;max-width:18ch}
+.hero.home .lead{margin:0 auto 34px;font-size:clamp(16px,2vw,19px)}
+.herolock{display:flex;justify-content:center;margin:0 auto 18px}
+.herolock .tile.big{width:86px;height:86px;border-radius:26px;box-shadow:0 22px 40px -22px color-mix(in srgb,var(--ink) 70%,transparent),0 0 0 1px var(--line)}
+.herolock .tile.big .mk{width:66px;height:66px}
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:start}
+.svc{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px 22px 22px;cursor:pointer;font:inherit;color:var(--ink);text-align:start;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s;box-shadow:0 22px 44px -36px color-mix(in srgb,var(--ink) 60%,transparent);animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+.svc:nth-child(2){animation-delay:.08s}.svc:nth-child(3){animation-delay:.16s}
+.svc:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--acc) 55%,var(--line));box-shadow:0 30px 50px -30px color-mix(in srgb,var(--ink) 55%,transparent)}
+.svc:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.sico{width:52px;height:52px;border-radius:16px;background:var(--ink);display:grid;place-items:center;flex:none}
+.sico svg{width:26px;height:26px;fill:none;stroke:#E2C98F;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.stx{display:flex;flex-direction:column;gap:4px}
+.stx b{font-family:AlexLatin,"IBM Plex Sans Arabic",sans-serif;font-size:20px;font-weight:700;line-height:1.3}
+.stx small{font-size:15px;color:var(--mute);line-height:1.55}
+.sgo{position:absolute;top:24px;inset-inline-end:22px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background .25s,border-color .25s}
+.sgo::before{content:"";width:8px;height:8px;border-top:2px solid var(--ink);border-inline-end:2px solid var(--ink);transform:rotate(45deg);margin-inline-end:3px}
+[dir=rtl] .sgo::before{transform:rotate(-45deg)}
+.svc:hover .sgo{background:var(--ink);border-color:var(--ink)}.svc:hover .sgo::before{border-color:#fff}
+.free{margin:22px 0 0;color:var(--accT);font-weight:600;font-size:14.5px;letter-spacing:.01em}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+
+/* flow header + progress */
+.tools{padding:20px 0 70px}
+.flowtop{display:flex;align-items:center;gap:12px;max-width:720px;margin:0 auto 14px}
+.back{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 14px 0 12px;font:inherit;font-weight:600;font-size:14.5px;color:var(--ink2);cursor:pointer}
+.back .ar{width:8px;height:8px;border-bottom:2px solid currentColor;border-inline-start:2px solid currentColor;transform:rotate(45deg)}
+[dir=rtl] .back .ar{transform:rotate(-45deg)}
+.flowname{margin:0;margin-inline-start:auto;font-family:AlexLatin,"IBM Plex Sans Arabic",sans-serif;font-weight:700;color:var(--ink);font-size:16px}
+.stepper{--p:0;position:relative;display:flex;justify-content:space-between;list-style:none;padding:0;margin:0 auto 22px;max-width:720px}
+.stepper::before,.stepper::after{content:"";position:absolute;top:15px;inset-inline:16px;height:2px;background:var(--line);border-radius:2px}
+.stepper::after{background:var(--acc);inset-inline-end:auto;width:calc((100% - 32px) * var(--p));transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.stepper li{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;min-width:0}
+.stepper li:first-child{align-items:flex-start}.stepper li:last-child{align-items:flex-end}
+.stepper i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px;background:var(--card);border:2px solid var(--line);color:var(--mute);transition:all .3s}
+.stepper span{font-size:13px;color:var(--mute);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.stepper li.on i{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--acc2) 70%,transparent)}
+.stepper li.on span{color:var(--ink)}
+.stepper li.done i{background:var(--acc);border-color:var(--acc);color:#fff}
+.stepper li.done i::before{content:"";width:9px;height:5px;border-inline-start:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+[dir=rtl] .stepper li.done i::before{transform:rotate(45deg) translate(-1px,-1px)}
+
+/* wizard card */
+.card.wiz{max-width:720px;margin:0 auto;padding:clamp(22px,4vw,38px)}
+.wiz h2{font-family:AlexLatin,"IBM Plex Sans Arabic",sans-serif;font-size:clamp(23px,3.4vw,30px);font-weight:700;margin:0 0 6px}
+html[lang=en] .wiz h2{font-family:Fraunces,Georgia,serif;font-weight:600}
+.ssub{margin:0 0 22px;color:var(--mute);font-size:16px}
+.wiz .drop{padding:clamp(30px,6vw,52px) 16px;border-radius:22px;gap:6px}
+.wiz .drop b{font-size:18px}
+.wiz .dico{width:58px;height:58px;margin-bottom:8px;box-shadow:0 14px 26px -14px color-mix(in srgb,var(--ink) 80%,transparent)}
+.dico svg{width:26px;height:26px;fill:none;stroke:#E2C98F;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.wiz .drop.has{border-style:solid;border-color:var(--good);background:color-mix(in srgb,var(--good) 7%,var(--card))}
+.alts{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin:14px 0 6px}
+.alts .dot2{display:none}
+.lnk{border:0;background:none;padding:4px 2px;font:inherit;font-size:15px;font-weight:600;color:var(--accT);cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,var(--acc) 50%,transparent)}
+.lnk:hover{color:var(--ink)}
+.backstep{display:block;margin:12px auto 0}
+.bigin{min-height:58px;font-size:18px;border-radius:16px;padding:14px 18px}
+.keep{display:flex;align-items:center;gap:10px;margin:14px 2px 4px;font-size:15px;color:var(--ink2);cursor:pointer}
+.keep input{width:20px;height:20px;min-height:0;padding:0;flex:none;accent-color:var(--ink)}
+.wiz .btn.big{margin-top:18px;min-height:60px;font-size:18px}
+.wiz .status,.wiz .err{margin:16px 0 0;text-align:center}
+.step.enter{animation:stepin .42s cubic-bezier(.2,.8,.2,1) both}
+@keyframes stepin{from{opacity:0;transform:translateY(12px)}}
+.usecv{display:flex;align-items:center;gap:14px;width:100%;text-align:start;border:1.5px solid var(--line);background:var(--card);border-radius:20px;padding:16px 18px;margin:0 0 14px;cursor:pointer;font:inherit;color:var(--ink)}
+.usecv .sico{width:44px;height:44px;border-radius:14px;background:var(--bg2)}
+.usecv .sico svg{stroke:var(--mute);stroke-width:2.2}
+.usecv.on{border-color:var(--ink);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc2) 70%,transparent)}
+.usecv.on .sico{background:var(--ink)}.usecv.on .sico svg{stroke:#E2C98F}
+.usecv .stx b{font-size:17px}
+#liSrc[hidden]+.usecv.on~.drop{display:none}
+
+/* quick checks as their own step */
+#cvOut.asking .bar,#cvOut.asking .outgrid,#cvOut.asking #dlNote{display:none}
+#cvOut.asking .boost{max-width:720px;margin:0 auto;padding:clamp(22px,4vw,36px);animation:stepin .42s cubic-bezier(.2,.8,.2,1) both}
+#cvOut.asking .boost h3{font-family:AlexLatin,"IBM Plex Sans Arabic",sans-serif;font-size:clamp(21px,3vw,26px);margin-bottom:6px}
+#cvOut.asking .bbtns{margin-top:22px}
+#cvOut.asking .bbtns .btn{min-height:54px;padding:0 26px;font-size:16.5px}
+#cvOut.asking .bchip span{padding:9px 14px;font-size:14.5px}
+
+/* lock: the shackle drops and clicks shut */
+.mk .shk{animation:shut .9s cubic-bezier(.3,1.5,.55,1) .35s both}
+.mk .lbody{transform-box:fill-box;transform-origin:50% 100%;animation:clk .35s ease-out 1.05s both}
+.mk .kh{transform-box:fill-box;transform-origin:50% 50%;animation:glint 2.4s ease-in-out 1.6s both}
+@keyframes shut{0%{transform:translateY(-13px)}55%{transform:translateY(-13px)}85%{transform:translateY(1.5px)}100%{transform:none}}
+@keyframes clk{0%{transform:none}40%{transform:scale(1.04,.96)}100%{transform:none}}
+@keyframes glint{0%,100%{opacity:1}50%{opacity:.55}}
+
+/* AI assistant */
+.bot{position:fixed;inset-inline-end:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:12px;pointer-events:none}
+[dir=rtl] .bot{align-items:flex-start}
+.bot>*{pointer-events:auto}
+.botfab{width:62px;height:62px;border-radius:50%;border:0;padding:0;cursor:pointer;background:linear-gradient(150deg,#F7F1E4,#E8DCC1);box-shadow:0 18px 34px -14px rgba(19,33,63,.55),0 0 0 1px rgba(184,149,90,.35);display:grid;place-items:center;transition:transform .25s;animation:fabin .6s cubic-bezier(.2,.8,.2,1) 1.2s both}
+.botfab:hover{transform:translateY(-3px) rotate(-4deg)}
+.botfab .robo{width:46px;height:46px}
+.robo .eyes{transform-box:fill-box;transform-origin:50% 50%;animation:blink 4.5s infinite}
+.robo .ant{animation:pulse 2.2s ease-in-out infinite}
+@keyframes blink{0%,92%,100%{transform:none}95%{transform:scaleY(.15)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes fabin{from{opacity:0;transform:translateY(20px) scale(.8)}}
+.bothi{position:relative;width:min(300px,calc(100vw - 36px));background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 16px 14px;box-shadow:0 26px 50px -24px rgba(19,33,63,.5);animation:slidein .55s cubic-bezier(.2,.9,.25,1.1) both}
+.bothi p{margin:0 28px 10px 0;font-weight:600;font-size:15.5px;line-height:1.5;color:var(--ink)}
+[dir=rtl] .bothi p{margin:0 0 10px 28px}
+.bhb{display:flex;gap:6px;align-items:center}
+.bx{position:absolute;top:8px;inset-inline-end:8px;width:30px;height:30px;border-radius:50%;border:0;background:none;font-size:22px;line-height:1;color:var(--mute);cursor:pointer}
+.bx:hover{background:var(--bg2)}
+@keyframes slidein{from{opacity:0;transform:translateX(40px)}}
+[dir=rtl] .bothi{animation-name:slideinr}
+@keyframes slideinr{from{opacity:0;transform:translateX(-40px)}}
+.botpanel{width:min(380px,calc(100vw - 24px));height:min(560px,calc(100vh - 120px));background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:0 34px 70px -30px rgba(19,33,63,.6);display:flex;flex-direction:column;overflow:hidden;animation:panelin .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes panelin{from{opacity:0;transform:translateY(16px) scale(.97)}}
+.bothead{position:relative;display:flex;align-items:center;gap:10px;padding:14px 16px;background:linear-gradient(135deg,#13213F,#1F2A44);color:#fff}
+.bothead .bx{color:#fff;top:50%;transform:translateY(-50%)}.bothead .bx:hover{background:rgba(255,255,255,.12)}
+.botav{width:40px;height:40px;border-radius:50%;background:linear-gradient(150deg,#F7F1E4,#E8DCC1);display:grid;place-items:center;flex:none}
+.botav .robo{width:32px;height:32px}
+.bnm{display:flex;flex-direction:column;line-height:1.25}.bnm b{font-size:15px}.bnm small{color:#D9C9A3;font-size:12px;font-weight:600;letter-spacing:.08em}
+.botlog{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.bm{display:flex}.bm p{margin:0;max-width:85%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.6;background:var(--card);border:1px solid var(--line);color:var(--ink);overflow-wrap:anywhere}
+.bm.user{justify-content:flex-end}.bm.user p{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bm.ai p{border-end-start-radius:6px}.bm.user p{border-end-end-radius:6px}
+.typing p{display:flex;gap:5px;padding:14px}.typing i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:dot 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.botqs{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px;background:var(--bg)}
+.botqs:empty{display:none}
+.botin{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:var(--card)}
+.botin input{min-height:46px;border-radius:999px;padding:10px 16px;font-size:15.5px}
+.botin .btn{min-height:46px;width:46px;padding:0;border-radius:50%;flex:none}
+.botin svg{width:20px;height:20px;fill:#fff}
+[dir=rtl] .botin svg{transform:scaleX(-1)}
+.bot.open .botfab{display:none}
+@media (max-width:620px){
+  .svcs{grid-template-columns:1fr;gap:12px}
+  .svc{flex-direction:row;align-items:center;padding:18px 16px;gap:14px;border-radius:20px}
+  .svc .sico{width:48px;height:48px}
+  .stx b{font-size:18px}.stx small{font-size:14px}
+  .sgo{position:static;margin-inline-start:auto;flex:none;width:30px;height:30px}
+  .hero.home{padding-top:28px}
+  .stepper span{font-size:11.5px}
+  .bot{inset-inline-end:12px;bottom:12px}
+  .botpanel{position:fixed;inset:auto 0 0 0;width:100%;height:78vh;border-radius:24px 24px 0 0}
+  .botfab{width:56px;height:56px}
+}
+@media (prefers-reduced-motion:reduce){
+  .svc,.step.enter,#cvOut.asking .boost,.mk .shk,.mk .lbody,.mk .kh,.botfab,.robo .eyes,.robo .ant,.bothi,.botpanel,.stepper::after{animation:none!important;transition:none!important}
+  .svc:hover,.botfab:hover{transform:none}
+}
+
 </style>
 <script>
 /* ===== SETTINGS: settings =====
@@ -332,9 +569,9 @@ html[lang=en] .share h2{font-family:Fraunces,Georgia,serif;font-weight:600}
    SHARE_URL: the link people open, e.g. https://heshamibrahimm10-maker.github.io/cv/
    SUPABASE_ANON_KEY: leave empty (only needed if "Verify JWT" stays on for the function) */
 window.SETTINGS = {
-  API_URL: "",
-  SHARE_URL: "",
-  SUPABASE_ANON_KEY: ''
+  API_URL: "https://ellkdileofqnzqcgyibd.supabase.co/functions/v1/CV-AI",
+  SHARE_URL: "https://heshamibrahimm10-maker.github.io/-HR/",
+  SUPABASE_ANON_KEY: ""
 };
 </script>
 </head>
@@ -342,27 +579,22 @@ window.SETTINGS = {
 <header class="top">
   <div class="wrap topin">
     <a class="me" href="#top"><span class="tile" id="brandTile"></span><span class="wmk" dir="rtl"><b>من جوّه ال <i>HR</i></b><small dir="ltr">by HR Mastermind</small></span></a>
-    <div class="tright"><button id="langBtn" class="lang" type="button"></button></div>
+    <div class="tright"><button id="installBtn" class="lang inst" type="button" hidden><span aria-hidden="true">&#8595;</span><span data-t="install"></span></button><button id="langBtn" class="lang" type="button"></button></div>
   </div>
 </header>
 
-<section class="hero" id="top">
-  <div class="wrap heroin">
-    <div class="htxt">
-            <p class="kick" data-t="heroKicker"></p>
-      <h1 data-t="heroTitle"></h1>
-      <p class="lead" data-t="heroText"></p>
-      <div class="hbtns"><a href="#tools" class="btn red" data-go="cv" data-t="goCv"></a><a href="#tools" class="btn ghost" data-go="li" data-t="goLi"></a></div>
-    </div>
-    <div class="hart" aria-hidden="true">
-      <div class="cvpaper"><i class="l w60 c"></i><i class="l w40 c"></i><i class="h"></i><i class="l"></i><i class="l w90"></i><i class="h"></i><i class="l w70"></i><i class="l w80"></i><i class="l w50"></i><i class="h"></i><i class="l w90"></i><i class="l w60"></i><i class="h"></i><i class="l w80"></i><i class="l w40"></i></div>
-      <div class="score"><b>92</b><small>ATS</small></div>
-      <div class="chip"><span class="dot"></span>Word · PDF</div>
-      <i class="stamp"></i>
-    </div>
-  </div>
+<section class="hero home" id="top">
   <div class="wrap">
-    <ol class="how"><li><b>1</b><span data-t="how1"></span></li><li><b>2</b><span data-t="how2"></span></li><li><b>3</b><span data-t="how3"></span></li></ol>
+    <div class="herolock" id="heroLock" aria-hidden="true"></div>
+    <p class="kick" data-t="heroKicker"></p>
+    <h1 data-t="heroTitle"></h1>
+    <p class="lead" data-t="heroText"></p>
+    <div class="svcs">
+      <button class="svc" type="button" data-go="cv"><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 12h6M10 16h6"/></svg></span><span class="stx"><b data-t="svcCvT"></b><small data-t="svcCvS"></small></span><span class="sgo" aria-hidden="true"></span></button>
+      <button class="svc" type="button" data-go="rv"><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M8.5 11l2 2 3.5-4"/></svg></span><span class="stx"><b data-t="svcRvT"></b><small data-t="svcRvS"></small></span><span class="sgo" aria-hidden="true"></span></button>
+      <button class="svc" type="button" data-go="li"><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-3.2c0-1.4 1-2.3 2.2-2.3s2.1.9 2.1 2.3V16"/></svg></span><span class="stx"><b data-t="svcLiT"></b><small data-t="svcLiS"></small></span><span class="sgo" aria-hidden="true"></span></button>
+    </div>
+    <p class="free" data-t="freeLine"></p>
   </div>
 </section>
 
@@ -374,9 +606,11 @@ window.SETTINGS = {
   </div>
 </section>
 
-<main id="tools" class="tools">
+<main id="tools" class="tools" hidden>
   <div class="wrap">
-    <div class="tabs" role="tablist">
+    <div class="flowtop"><button class="back" id="backHome" type="button"><span aria-hidden="true" class="ar"></span><span data-t="allSvc"></span></button><p class="flowname" id="flowName"></p></div>
+    <ol class="stepper" id="stepper"></ol>
+    <div class="tabs" role="tablist" hidden>
       <button role="tab" id="tabCv" data-tab="cv" data-t="tabCv"></button>
       <button role="tab" id="tabRv" data-tab="rv" data-t="tabRv"></button>
       <button role="tab" id="tabLi" data-tab="li" data-t="tabLi"></button>
@@ -384,23 +618,28 @@ window.SETTINGS = {
 
     <!-- CV -->
     <section id="pCv" class="panel">
-      <div id="cvStart" class="card">
-        <div class="seg" id="cvSrc">
-          <button data-src="upload" data-t="srcUpload"></button><button data-src="paste" data-t="srcPaste"></button><button data-src="scratch" data-t="srcScratch"></button>
+      <div id="cvStart" class="card wiz">
+        <div class="step" data-step="1">
+          <h2 data-t="cvS1T"></h2><p class="ssub" data-t="cvS1S"></p>
+          <div class="seg" id="cvSrc" hidden><button data-src="upload"></button><button data-src="paste"></button><button data-src="scratch"></button></div>
+          <label class="drop" id="cvDrop"><input type="file" id="cvFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></span><b data-t="drop"></b><small id="cvFileName" data-t="dropHint"></small></label>
+          <textarea id="cvPaste" rows="9" hidden></textarea>
+          <p class="alts"><button class="lnk" type="button" data-cvsrc="paste" data-t="noCv"></button><button class="lnk" type="button" data-cvsrc="upload" data-t="haveFile" hidden></button><span class="dot2" aria-hidden="true">·</span><button class="lnk" type="button" data-cvsrc="scratch" data-t="blankForm"></button></p>
+          <button class="btn red big" id="cvNext" type="button" data-t="next"></button>
         </div>
-        <label class="drop" id="cvDrop"><input type="file" id="cvFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico">⇪</span><b data-t="drop"></b><small id="cvFileName" data-t="dropHint"></small></label>
-        <textarea id="cvPaste" rows="8" hidden></textarea>
-        <div class="modew" id="cvModeW"><span data-t="mode"></span><div class="seg sm" id="cvMode"><button data-mode="rewrite" data-t="modeRewrite"></button><button data-mode="format" data-t="modeFormat"></button></div></div>
-        <div class="opts">
-          <label><span data-t="lang"></span><select id="cvLang"></select><input id="cvLangOther" hidden></label>
-          <label><span data-t="target"></span><input id="cvTarget"></label>
+        <div class="step" data-step="2" hidden>
+          <h2 data-t="jobT"></h2><p class="ssub" data-t="jobS"></p>
+          <input id="cvTarget" class="bigin" dir="auto">
+          <label class="keep"><input type="checkbox" id="cvKeep"><span data-t="keepWords"></span></label>
+          <button class="btn red big" id="cvGo" type="button" data-t="makeCv"></button>
+          <button class="lnk backstep" type="button" data-back="cv" data-t="backStep"></button>
         </div>
-        <button class="btn red big" id="cvGo" type="button" data-t="makeCv"></button>
         <p class="status" id="cvStatus" hidden><i class="spin"></i><span></span></p>
         <p class="err" id="cvErr" hidden></p>
       </div>
 
       <div id="cvOut" hidden>
+        <div class="card boost" id="boostCard" hidden></div>
         <div class="bar">
           <button class="btn ink" id="dlWord" type="button"><span class="fi">W</span><span data-t="dlWord"></span></button>
           <button class="btn line" id="dlPdf" type="button"><span class="fi">PDF</span><span data-t="dlPdf"></span></button>
@@ -419,9 +658,11 @@ window.SETTINGS = {
               <div class="chatchips" id="chatChips"></div>
               <div class="chatin"><textarea id="chatIn" rows="2"></textarea><button class="btn ink" id="chatGo" type="button" data-t="chatSend"></button></div>
             </div>
+            <div class="card rate" id="rateCv" data-svc="cv"></div>
             <div class="card notes" id="notesCard" hidden><h3 data-t="notesT"></h3><ul id="notes"></ul></div>
             <div class="card ats"><i class="mini" aria-hidden="true"></i><p data-t="atsOk"></p></div>
             <button class="btn red" id="cvImprove" type="button" hidden data-t="improve"></button>
+            <div class="card alt" id="altCard"></div>
           </aside>
         </div>
       </div>
@@ -429,13 +670,21 @@ window.SETTINGS = {
 
     <!-- Review -->
     <section id="pRv" class="panel" hidden>
-      <div id="rvStart" class="card">
-        <p class="pintro" data-t="rvIntro"></p>
-        <div class="seg" id="rvSrc"><button data-src="upload" data-t="srcUpload"></button><button data-src="paste" data-t="srcPaste"></button></div>
-        <label class="drop" id="rvDrop"><input type="file" id="rvFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico">⇪</span><b data-t="drop"></b><small id="rvFileName" data-t="dropHint"></small></label>
-        <textarea id="rvPaste" rows="8" hidden></textarea>
-        <div class="opts one"><label><span data-t="target"></span><input id="rvTarget"></label></div>
-        <button class="btn red big" id="rvGo" type="button" data-t="makeRv"></button>
+      <div id="rvStart" class="card wiz">
+        <div class="step" data-step="1">
+          <h2 data-t="rvS1T"></h2><p class="ssub" data-t="rvS1S"></p>
+          <div class="seg" id="rvSrc" hidden><button data-src="upload"></button><button data-src="paste"></button></div>
+          <label class="drop" id="rvDrop"><input type="file" id="rvFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></span><b data-t="drop"></b><small id="rvFileName" data-t="dropHint"></small></label>
+          <textarea id="rvPaste" rows="9" hidden></textarea>
+          <p class="alts"><button class="lnk" type="button" data-rvsrc="paste" data-t="pasteInstead"></button><button class="lnk" type="button" data-rvsrc="upload" data-t="haveFile" hidden></button></p>
+          <button class="btn red big" id="rvNext" type="button" data-t="next"></button>
+        </div>
+        <div class="step" data-step="2" hidden>
+          <h2 data-t="jobT"></h2><p class="ssub" data-t="jobS"></p>
+          <input id="rvTarget" class="bigin" dir="auto">
+          <button class="btn red big" id="rvGo" type="button" data-t="makeRv"></button>
+          <button class="lnk backstep" type="button" data-back="rv" data-t="backStep"></button>
+        </div>
         <p class="status" id="rvStatus" hidden><i class="spin"></i><span></span></p>
         <p class="err" id="rvErr" hidden></p>
       </div>
@@ -444,17 +693,22 @@ window.SETTINGS = {
 
     <!-- LinkedIn -->
     <section id="pLi" class="panel" hidden>
-      <div id="liStart" class="card">
-        <div class="seg" id="liSrc">
-          <button data-src="cv" data-t="srcFromCv"></button><button data-src="upload" data-t="srcUpload"></button><button data-src="paste" data-t="srcPaste"></button>
+      <div id="liStart" class="card wiz">
+        <div class="step" data-step="1">
+          <h2 data-t="liS1T"></h2><p class="ssub" data-t="liS1S"></p>
+          <div class="seg" id="liSrc" hidden><button data-src="cv"></button><button data-src="upload"></button><button data-src="paste"></button></div>
+          <button class="usecv" id="liUseCv" type="button" hidden><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="stx"><b data-t="useCvT"></b><small data-t="useCvS"></small></span></button>
+          <label class="drop" id="liDrop"><input type="file" id="liFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></span><b data-t="dropLi"></b><small id="liFileName" data-t="dropLiHint"></small></label>
+          <textarea id="liPaste" rows="9" hidden></textarea>
+          <p class="alts"><button class="lnk" type="button" data-lisrc="paste" data-t="noCv"></button><button class="lnk" type="button" data-lisrc="upload" data-t="haveFile" hidden></button></p>
+          <button class="btn red big" id="liNext" type="button" data-t="next"></button>
         </div>
-        <label class="drop" id="liDrop"><input type="file" id="liFile" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"><span class="dico">⇪</span><b data-t="dropLi"></b><small id="liFileName" data-t="dropLiHint"></small></label>
-        <textarea id="liPaste" rows="8" hidden></textarea>
-        <div class="opts">
-          <label><span data-t="langLi"></span><select id="liLang"></select><input id="liLangOther" hidden></label>
-          <label><span data-t="target"></span><input id="liTarget"></label>
+        <div class="step" data-step="2" hidden>
+          <h2 data-t="jobT"></h2><p class="ssub" data-t="jobS"></p>
+          <input id="liTarget" class="bigin" dir="auto">
+          <button class="btn red big" id="liGo" type="button" data-t="makeLi"></button>
+          <button class="lnk backstep" type="button" data-back="li" data-t="backStep"></button>
         </div>
-        <button class="btn red big" id="liGo" type="button" data-t="makeLi"></button>
         <p class="status" id="liStatus" hidden><i class="spin"></i><span></span></p>
         <p class="err" id="liErr" hidden></p>
       </div>
@@ -465,22 +719,27 @@ window.SETTINGS = {
           <aside class="side">
             <div class="card" id="liHelp"></div>
             <div class="card notes" id="liTipsCard" hidden><h3 data-t="tipsT"></h3><ul id="liTips"></ul></div>
+            <div class="card rate" id="rateLi" data-svc="linkedin"></div>
             <button class="btn txt" id="liRestart" type="button" data-t="restart"></button>
           </aside>
         </div>
+        <div class="card libanner" id="liBanner">
+          <h3 data-t="bnT"></h3><p class="chatsub" data-t="bnSub"></p>
+          <div class="bnwrap"><canvas id="bnCanvas" width="1584" height="396"></canvas></div>
+          <div class="bnctl">
+            <div class="seg" id="bnStyle"><button data-s="navy" data-t="bnNavy"></button><button data-s="ivory" data-t="bnIvory"></button><button data-s="slate" data-t="bnSlate"></button></div>
+            <label class="bnname"><input type="checkbox" id="bnName"><span data-t="bnName"></span></label>
+            <button class="btn ink" id="bnDl" type="button" data-t="bnDl"></button>
+          </div>
+          <div class="bnedit"><input id="bnL1" dir="auto"><input id="bnL2" dir="auto"></div>
+        </div>
+        <h3 class="lialltitle" data-t="liAllT"></h3>
+        <div class="liall" id="liAll"></div>
       </div>
     </section>
   </div>
 </main>
 
-<section class="share" id="share">
-  <div class="wrap shin">
-    <div><h2 data-t="shareT"></h2><p data-t="shareText"></p>
-      <div class="linkrow"><input id="shareUrl" readonly aria-label="link"><button class="btn paper" id="copyUrl" type="button" data-t="copy"></button></div>
-    </div>
-    <div class="msgs" id="msgs"></div>
-  </div>
-</section>
 
 <footer class="foot">
   <div class="wrap footin">
@@ -489,6 +748,20 @@ window.SETTINGS = {
     <i class="fstamp" aria-hidden="true"></i>
   </div>
 </footer>
+<div class="bot" id="bot">
+  <div class="bothi" id="botHi" hidden role="status">
+    <button class="bx" id="botHiX" type="button" aria-label="Close">&times;</button>
+    <p data-t="botHi"></p>
+    <div class="bhb"><button class="btn ink sm" id="botHiGo" type="button" data-t="botOpen"></button><button class="btn txt sm" id="botHiNo" type="button" data-t="botLater"></button></div>
+  </div>
+  <section class="botpanel" id="botPanel" hidden role="dialog" aria-labelledby="botName">
+    <header class="bothead"><span class="botav"><svg class="robo" viewBox="0 0 48 48" aria-hidden="true"><line x1="24" y1="13" x2="24" y2="6.5" stroke="#C9A66B" stroke-width="2.2" stroke-linecap="round"/><circle class="ant" cx="24" cy="5.5" r="3" fill="#E2C98F"/><rect x="5" y="22" width="4" height="9" rx="2" fill="#C9A66B"/><rect x="39" y="22" width="4" height="9" rx="2" fill="#C9A66B"/><rect x="8.5" y="13" width="31" height="26" rx="10" fill="#1F2A44"/><rect x="12.5" y="18" width="23" height="15" rx="7" fill="#0E1730"/><g class="eyes"><rect x="17" y="22" width="4" height="5.5" rx="2" fill="#F3E3BC"/><rect x="27" y="22" width="4" height="5.5" rx="2" fill="#F3E3BC"/></g><path d="M20.5 30c2 1.4 5 1.4 7 0" fill="none" stroke="#C9A66B" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="bnm"><b id="botName" data-t="botName"></b><small>AI</small></span><button class="bx" id="botX" type="button" aria-label="Close">&times;</button></header>
+    <div class="botlog" id="botLog" aria-live="polite"></div>
+    <div class="botqs" id="botQs"></div>
+    <form class="botin" id="botForm"><input id="botIn" autocomplete="off" dir="auto" maxlength="1200"><button class="btn ink" id="botGo" type="submit" aria-label="Send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button></form>
+  </section>
+  <button class="botfab" id="botFab" type="button" aria-label="AI assistant"><svg class="robo" viewBox="0 0 48 48" aria-hidden="true"><line x1="24" y1="13" x2="24" y2="6.5" stroke="#C9A66B" stroke-width="2.2" stroke-linecap="round"/><circle class="ant" cx="24" cy="5.5" r="3" fill="#E2C98F"/><rect x="5" y="22" width="4" height="9" rx="2" fill="#C9A66B"/><rect x="39" y="22" width="4" height="9" rx="2" fill="#C9A66B"/><rect x="8.5" y="13" width="31" height="26" rx="10" fill="#1F2A44"/><rect x="12.5" y="18" width="23" height="15" rx="7" fill="#0E1730"/><g class="eyes"><rect x="17" y="22" width="4" height="5.5" rx="2" fill="#F3E3BC"/><rect x="27" y="22" width="4" height="5.5" rx="2" fill="#F3E3BC"/></g><path d="M20.5 30c2 1.4 5 1.4 7 0" fill="none" stroke="#C9A66B" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+</div>
 <div class="toast" id="toast" hidden></div>
 
 <script>
@@ -497,8 +770,8 @@ window.I18N = {
     brandSub: 'HR Mastermind',
     langBtn: 'EN',
     heroKicker: 'خدمة مجانية من HR Mastermind',
-    heroTitle: 'CV يعدّي من ال ATS، وبروفايل LinkedIn يتشاف',
-    heroText: 'ارفع ال CV بتاعك أو اكتبه من الأول. ال AI يقيّمه بالدرجة، أو يعيد كتابته بشكل تقرأه أنظمة التوظيف، وتنزّله Word و PDF متنسقين. وكمان يكتبلك كلام بروفايل ال LinkedIn كله.',
+    heroTitle: 'ال CV وال LinkedIn بتوعك، على أعلى مستوى',
+    heroText: 'اختار اللي محتاجه، وكله في دقايق.',
     goCv: 'اعمل ال CV', goLi: 'ظبّط ال LinkedIn',
     how1: 'ارفع ال CV أو اكتبه أو الصق الكلام', how2: 'ال AI يقيّمه أو يعيد كتابته بلغة ال ATS', how3: 'نزّله Word و PDF',
     tabCv: 'اعمل CV', tabLi: 'LinkedIn',
@@ -514,7 +787,7 @@ window.I18N = {
     mode: 'تحب نعمل إيه في الكلام؟', modeRewrite: 'حسّن الصياغة', modeFormat: 'نسّق بس، من غير ما تغيّر كلامي',
 
     srcUpload: 'ارفع ملف', srcPaste: 'الصق النص', srcScratch: 'ابدأ من الصفر', srcFromCv: 'من ال CV اللي عملته',
-    drop: 'اختار ملف ال CV', dropHint: 'PDF أو Word (.docx) أو صورة',
+    drop: 'دوس هنا واختار الملف', dropHint: 'PDF أو Word (.docx) أو صورة',
     dropLi: 'ارفع ال CV أو PDF بروفايل LinkedIn', dropLiHint: 'من البروفايل: More ثم Save to PDF',
     pasteHint: 'الصق هنا كلام ال CV كله',
     pasteLiHint: 'الصق كلام ال CV أو البروفايل',
@@ -529,7 +802,26 @@ window.I18N = {
     errPdf: 'حصلت مشكلة وإحنا بنعمل الملف. جرّب تاني.',
     chatT: 'عايز تعدّل حاجة؟', chatSub: 'اكتبلي اللي عايزه، وأنا أعدّل ال CV وتنزّله تاني.', chatSend: 'ابعت', chatPh: 'مثلا: خلّي ال summary أقصر، أو ضيف إني مسكت تيم من 5',
     chatWait: 'بعدّل ال CV…', chatDone: 'عدّلته. تقدر تنزّله Word أو PDF.', chatErr: 'معرفتش أعدّل دلوقتي. جرّب تاني.', chatYou: 'إنت', chatMe: 'من جوّه ال HR',
-    chatChips: ['خلّيه صفحة واحدة', 'قوّي ال summary', 'رتّب ال skills حسب الوظيفة', 'ترجمه عربي'],
+    chatChips: ['خلّيه صفحة واحدة', 'قوّي ال summary', 'رتّب ال skills حسب الوظيفة', 'ركّز على النتايج'],
+    install: 'نزّل الأبلكيشن', installIos: 'عشان تنزّله على الآيفون: دوس زرار المشاركة في Safari، وبعدين «Add to Home Screen».',
+    rateT: 'الخدمة دي فادتك قد إيه؟', ratePh: 'عايز تقول حاجة؟ (اختياري)', rateSend: 'ابعت التقييم', rateThanks: 'شكرا! تقييمك بيفرق معانا.',
+    phLong: 'لسه شغالين عليه… ممكن ياخد لحد دقيقة.', phLonger: 'قرّبنا نخلص، ثواني.',
+    svcCvT: 'اعملّي CV', svcCvS: 'ارفع ال CV بتاعك، وخد نسخة أقوى Word و PDF.',
+    svcRvT: 'قيّم ال CV بتاعي', svcRvS: 'درجة من 100، وإيه اللي محتاج يتصلّح.',
+    svcLiT: 'بروفايل LinkedIn', svcLiS: 'كل سيكشن مكتوب جاهز، ومعاه صورة غلاف.',
+    freeLine: 'مجانًا بالكامل', allSvc: 'كل الخدمات', next: 'التالي', backStep: 'رجوع',
+    cvS1T: 'ارفع ال CV بتاعك', cvS1S: 'PDF أو Word أو صورة. أي شكل ينفع، والباقي علينا.',
+    noCv: 'مفيش CV؟ اكتب أو الصق بياناتك', haveFile: 'عندي ملف، هرفعه', blankForm: 'املا فورم فاضي',
+    jobT: 'بتقدّم على وظيفة إيه؟', jobS: 'اختياري. بيساعدنا نستخدم الكلمات اللي أنظمة التوظيف بتدوّر عليها.', keepWords: 'سيب كلامي زي ما هو، نسّقه بس',
+    rvS1T: 'ارفع ال CV اللي عايز تقيّمه', rvS1S: 'هتاخد درجة من 100 وقائمة واضحة باللي محتاج يتصلّح.', pasteInstead: 'الصق النص بدل كده',
+    liS1T: 'ابدأ من ال CV بتاعك', liS1S: 'ال CV أو ملف PDF البروفايل بيدّوا أحسن نتيجة.', useCvT: 'استخدم ال CV اللي لسه عامله', useCvS: 'دوسة واحدة، من غير ما ترفع حاجة.',
+    stCv: ['ارفع', 'الوظيفة', 'أسئلة سريعة', 'ال CV بتاعك'], stRv: ['ارفع', 'الوظيفة', 'النتيجة'], stLi: ['بياناتك', 'الوظيفة', 'البروفايل'],
+    botHi: 'أهلا بيك! محتاج مساعدة في ال CV أو ال LinkedIn؟', botName: 'مساعد من جوّه ال HR', botOpen: 'اسألني', botLater: 'مش دلوقتي', botPh: 'اكتب سؤالك…', botSend: 'ابعت', botWelcome: 'أهلا! أنا هنا أساعدك. اسألني عن ال CV أو ال LinkedIn أو المقابلات، أو عن الموقع نفسه.', botQs: ['أبدأ منين؟', 'إزاي ال CV يعدّي من ال ATS؟', 'أكتب إيه في ال About؟'], botErr: 'معلش، حصلت مشكلة. جرّب تاني.', botClose: 'اقفل',
+    liAllT: 'كل سيكشن جاهز للنسخ', liCopyTitle: 'انسخ العنوان', liCopyDesc: 'انسخ الوصف', liSkillsAll: 'كل المهارات', liTop: 'أهم 5 (ثبّتها)',
+    liShort: 'المعلومات اللي كتبتها قليلة. لو عندك CV ارفعه، البروفايل هيطلع أقوى بكتير.', liUpCv: 'هرفع ال CV', liGoOn: 'كمّل كده',
+    bnT: 'صورة الغلاف بتاعتك', bnSub: 'مقاس LinkedIn بالظبط 1584×396. الصورة الشخصية بتاعتك انت اللي تحطها.', bnNavy: 'كحلي', bnIvory: 'فاتح', bnSlate: 'رمادي', bnName: 'اسمي على الصورة', bnDl: 'نزّل الصورة JPG',
+    boostT: 'قبل النسخة النهائية: كام سؤال سريع', boostSub: 'علّم على اللي عندك فعلا، وجاوب على اللي تقدر عليه، وأنا أضيفه.', boostTech: 'مهارات تقنية ممكن تكون عندك', boostSoft: 'مهارات شخصية', boostLang: 'اللغات', boostLangPh: 'اللغة', boostQ: 'كام سؤال سريع', boostGo: 'حدّث ال CV', boostSkip: 'تخطّي', boostWait: 'بحدّث ال CV…', boostDone: 'ضفت اللي أكدته على ال CV.',
+    altT: 'محتاجه بلغة تانية؟', altSub: 'ال CV الأساسي إنجليزي. تقدر تاخد نسخة زيادة.', altAr: 'نسخة عربي', altFr: 'نسخة فرنساوي', altWait: 'بنترجم…', altReady: 'جاهزة:',
     notesT: 'عشان ال CV يبقى أقوى',
     dlWord: 'نزّل Word', dlPdf: 'نزّل PDF', edit: 'عدّل', preview: 'المعاينة', restart: 'ابدأ من جديد',
     saved: 'اتحفظ', declined: 'اتلغى التحميل',
@@ -564,8 +856,8 @@ window.I18N = {
     brandSub: 'HR Mastermind',
     langBtn: 'ع',
     heroKicker: 'A free service by HR Mastermind',
-    heroTitle: 'A CV that passes ATS, and a LinkedIn profile that gets seen',
-    heroText: 'Upload your CV or type it from scratch. AI scores it, or rewrites it in a format hiring systems read, and you download clean Word and PDF files. It also writes your whole LinkedIn profile.',
+    heroTitle: 'Your CV and LinkedIn, done right',
+    heroText: 'Pick what you need. It takes a few minutes.',
     goCv: 'Build my CV', goLi: 'Fix my LinkedIn',
     how1: 'Upload, type or paste your CV', how2: 'AI reviews it or rewrites it for ATS', how3: 'Download Word and PDF',
     tabCv: 'Build CV', tabLi: 'LinkedIn',
@@ -581,7 +873,7 @@ window.I18N = {
     mode: 'What should we do with your words?', modeRewrite: 'Improve the wording', modeFormat: 'Format only, keep my words',
 
     srcUpload: 'Upload a file', srcPaste: 'Paste text', srcScratch: 'Start from scratch', srcFromCv: 'Use the CV I made',
-    drop: 'Choose your CV file', dropHint: 'PDF, Word (.docx) or a photo',
+    drop: 'Tap here to choose your file', dropHint: 'PDF, Word (.docx) or a photo',
     dropLi: 'Upload your CV or LinkedIn PDF', dropLiHint: 'On your profile: More, then Save to PDF',
     pasteHint: 'Paste the full text of your CV here',
     pasteLiHint: 'Paste your CV or profile text',
@@ -596,7 +888,26 @@ window.I18N = {
     errPdf: 'Something went wrong making the file. Please try again.',
     chatT: 'Want to change something?', chatSub: 'Tell me what to change. I update the CV and you download it again.', chatSend: 'Send', chatPh: 'e.g. make the summary shorter, or add that I led a team of 5',
     chatWait: 'Updating your CV…', chatDone: 'Done. You can download it again as Word or PDF.', chatErr: 'I could not update it right now. Please try again.', chatYou: 'You', chatMe: 'من جوّه ال HR',
-    chatChips: ['Fit it on one page', 'Make the summary stronger', 'Order skills for the job', 'Translate to Arabic'],
+    chatChips: ['Fit it on one page', 'Make the summary stronger', 'Order skills for the job', 'Focus on results'],
+    install: 'Install the app', installIos: 'To install on iPhone: tap Share in Safari, then «Add to Home Screen».',
+    rateT: 'How useful was this?', ratePh: 'Anything to add? (optional)', rateSend: 'Send rating', rateThanks: 'Thank you! Your rating helps.',
+    phLong: 'Still working on it… this can take up to a minute.', phLonger: 'Almost done, a few more seconds.',
+    svcCvT: 'Build my CV', svcCvS: 'Upload your CV and get a stronger one, in Word and PDF.',
+    svcRvT: 'Review my CV', svcRvS: 'A score out of 100 and what to fix.',
+    svcLiT: 'LinkedIn profile', svcLiS: 'Every section written for you, plus a cover image.',
+    freeLine: 'Completely free', allSvc: 'All services', next: 'Next', backStep: 'Back',
+    cvS1T: 'Upload your CV', cvS1S: 'PDF, Word or a photo. Any shape is fine, we handle the rest.',
+    noCv: 'No CV? Type or paste your info', haveFile: 'I have a file, upload it', blankForm: 'Fill an empty form',
+    jobT: 'What job are you going for?', jobS: 'Optional. It helps us use the words hiring systems look for.', keepWords: 'Keep my own words, just format it',
+    rvS1T: 'Upload the CV to review', rvS1S: 'You get a score out of 100 and a clear list of fixes.', pasteInstead: 'Paste the text instead',
+    liS1T: 'Start from your CV', liS1S: 'Your CV or your LinkedIn PDF gives the best profile.', useCvT: 'Use the CV I just built', useCvS: 'One tap, nothing to upload.',
+    stCv: ['Upload', 'Job', 'Quick checks', 'Your CV'], stRv: ['Upload', 'Job', 'Result'], stLi: ['Your info', 'Job', 'Profile'],
+    botHi: 'Hi! Want help with your CV or LinkedIn?', botName: 'Your HR assistant', botOpen: 'Ask me', botLater: 'Not now', botPh: 'Type your question…', botSend: 'Send', botWelcome: 'Hi! I am here to help. Ask me about your CV, LinkedIn, interviews, or this site.', botQs: ['Where do I start?', 'How does a CV pass ATS?', 'What do I write in my About?'], botErr: 'Sorry, something went wrong. Please try again.', botClose: 'Close',
+    liAllT: 'Every section, ready to copy', liCopyTitle: 'Copy title', liCopyDesc: 'Copy description', liSkillsAll: 'All skills', liTop: 'Top 5 (pin these)',
+    liShort: 'You gave only a little information. If you have a CV, upload it and your profile will come out much stronger.', liUpCv: 'Upload my CV', liGoOn: 'Continue anyway',
+    bnT: 'Your cover image', bnSub: 'Exact LinkedIn size, 1584×396. Your profile photo is yours to add.', bnNavy: 'Navy', bnIvory: 'Light', bnSlate: 'Slate', bnName: 'My name on the image', bnDl: 'Download JPG',
+    boostT: 'Before your final CV: a few quick checks', boostSub: 'Tick what is true for you and answer what you can. I will add it.', boostTech: 'Technical skills you may have', boostSoft: 'Interpersonal skills', boostLang: 'Languages', boostLangPh: 'Language (e.g. Arabic)', boostQ: 'A few quick questions', boostGo: 'Update my CV', boostSkip: 'Skip', boostWait: 'Updating your CV…', boostDone: 'I added what you confirmed to your CV.',
+    altT: 'Need it in another language?', altSub: 'Your CV stays in English. Get an extra copy.', altAr: 'Arabic copy', altFr: 'French copy', altWait: 'Translating…', altReady: 'Ready:',
     notesT: 'To make your CV stronger',
     dlWord: 'Download Word', dlPdf: 'Download PDF', edit: 'Edit', preview: 'Preview', restart: 'Start again',
     saved: 'Saved', declined: 'Download cancelled',
@@ -645,7 +956,7 @@ window.CV_LANGS = [
   "location": "City, Country",
   "phone": "", "email": "", "linkedin": "", "website": "",
   "summary": "3-4 lines",
-  "skills": [ { "label": "group name", "items": ["skill", "skill"] } ],
+  "skills": [ { "label": "Technical Skills", "items": ["", ""] }, { "label": "Interpersonal Skills", "items": ["", ""] } ],
   "experience": [ { "title": "", "company": "", "location": "", "start": "", "end": "", "bullets": ["", ""] } ],
   "education": [ { "degree": "", "school": "", "location": "", "start": "", "end": "", "details": "" } ],
   "certifications": [ { "name": "", "issuer": "", "date": "" } ],
@@ -653,36 +964,57 @@ window.CV_LANGS = [
   "extras": [ { "heading": "", "items": [""] } ],
   "labels": { "summary": "", "skills": "", "experience": "", "education": "", "certifications": "", "languages": "" },
   "dir": "ltr or rtl",
-  "notes": ["short advice for the candidate"]
+  "notes": ["short advice for the candidate"],
+  "suggest": {
+    "technical": ["role skills the source does NOT mention, for the candidate to confirm"],
+    "soft": ["interpersonal skills for the candidate to confirm"],
+    "languages_missing": false,
+    "questions": [ { "key": "q1", "text": "short question" } ]
+  }
 }`;
 
   function cvPrompt({ source, language, target, uiLang, fromImages, mode }) {
     const keep = mode === 'format';
-    return `You are a senior recruiter and ATS (applicant tracking system) CV writer.
-${keep ? `FORMAT ONLY: put the candidate's CV below into a clean ATS structure WITHOUT rewriting it. Keep the candidate's own wording for the summary and every bullet; only fix clear spelling mistakes, split long paragraphs into bullets, and place each item in the right section. Ignore the rewriting rules below where they would change the candidate's words.` : `Rewrite the candidate's CV below into a clean, ATS-friendly CV.`}
+    const ui = uiLang === 'ar' ? 'Egyptian Arabic (keep CV and HR terms in English)' : 'English';
+    return `You are a senior recruiter, executive CV writer and ATS (applicant tracking system) expert. Your CVs get people interviews.
+${keep ? `FORMAT ONLY: put the candidate's material below into a clean, complete ATS structure WITHOUT rewriting it. Keep the candidate's own wording for the summary and every bullet; only fix clear spelling and grammar mistakes, split long paragraphs into bullets, and place each item in the right section. Ignore the rewriting rules below where they would change the candidate's words.` : `Write a substantially stronger, interview-winning, ATS-friendly CV from the candidate's material below. Do not lightly edit it: rewrite it like a top professional CV writer would.`}
+
+The material may be a CV, a job application form, a LinkedIn profile, or rough notes. Extract every real fact (names, employers, job titles, dates, places, degrees, schools, courses, tools, numbers, languages) and build a complete CV from it.
 
 OUTPUT LANGUAGE: ${language}. Write every field in ${language}, except proper nouns (people, companies, schools, products), emails, phone numbers and links, which stay exactly as in the source.
-${target ? `TARGET ROLE: ${target}. Tailor the title, summary, skill order and bullet wording to this role, using its common ATS keywords, but only where the candidate's real background supports them.` : 'No target role was given: keep the candidate\'s current direction.'}
+${target ? `TARGET ROLE: ${target}. Tailor the title line, summary, skill order and bullet wording to this role and use the keywords recruiters and ATS filters search for in this role, wherever the candidate's real background supports them.` : 'No target role was given: tailor the CV to the candidate\'s most recent role and direction.'}
 
-RULES
-- Never invent facts. Do not add employers, dates, degrees, certificates, numbers, tools or achievements that are not in the source. If the source has a number, keep it; if it has none, write a strong bullet without a number.
-- Fix spelling and grammar. Use strong action verbs, past tense for past roles and present tense for the current role.
-- 3 to 6 bullets per recent role, 2 to 4 for older or short roles; each bullet one line or two at most, no full stops at the end.
-- Experience and education in reverse chronological order (newest first).
-- Dates in one consistent short form, for example "Mar 2026" and "Present" (translated into ${language}). Use "" when a date is unknown.
-- Summary: 3 to 4 lines, third person without pronouns, no clichés such as "hard-working" or "team player".
-- Skills: 2 or 3 groups (for example technical skills, tools, soft skills), 4 to 10 items each, most relevant first. No ratings or bars.
-- Put courses and training under certifications. Put projects, volunteering, awards or memberships in "extras" only if the source has them.
+WRITING RULES
+- Never invent facts: no new employers, job titles, dates, degrees, certificates, numbers, percentages, tools or achievements that are not in the material. If the material has a number, keep it and make it prominent. If it has none, do not make one up: write a concrete outcome instead (what improved, for whom, at what scale the material states).
+- Every experience bullet: strong action verb + what you did + scope (team, budget, region, volume, systems, as given) + result or purpose. One line, two at most. No "Responsible for", "Duties included" or "Worked on". No full stops at the end.
+- Use varied, precise verbs (Led, Built, Designed, Launched, Reduced, Increased, Streamlined, Negotiated, Delivered, Implemented, Managed, Trained...). Past tense for past roles, present tense for the current role.
+- 4 to 6 bullets for recent or senior roles, 2 to 4 for older or short roles. Put the most impressive bullet first.
+- Summary: 3 to 4 lines, no pronouns. Line 1: professional title + years of experience only if the dates allow you to calculate it + core field. Then 2 to 3 strongest areas of expertise with keywords, and the value the candidate brings. No clichés ("hard-working", "team player", "dynamic", "results-driven").
+- Title line: the target role if given, otherwise the candidate's current or most senior title, optionally with 1 to 2 specialties separated by " | ".
+- Fix all spelling, grammar and capitalization. Consistent dates in a short form like "Mar 2026" and "Present" (written in ${language}); "" when unknown.
+- Experience and education newest first.
+
+SECTIONS (standard ATS order)
+- skills: always exactly these groups, in this order: "Technical Skills" (role-specific hard skills, methods, tools and systems, 6 to 12 items), then "Interpersonal Skills" (4 to 8 items). Translate the group labels into ${language}. Only include skills the material states or clearly shows through the work described. Short items of 1 to 4 words. No ratings or bars.
+- certifications: courses, training and certificates from the material.
+- languages: always its own section, one entry per language with a level (Native, Fluent, Professional, Intermediate, Basic, written in ${language}). Only languages the material mentions.
+- extras: projects, awards, volunteering or memberships only if the material has them, each with a clear heading.
 - Do not include photo, age, date of birth, marital status, religion, nationality, gender, military status, ID numbers, salary or references.
-- labels: the section headings written in ${language} (for English: Professional Summary, Skills, Professional Experience, Education, Certifications & Courses, Languages).
+- labels: the section headings written in ${language} (for English: Professional Summary, Core Skills, Professional Experience, Education, Certifications & Courses, Languages).
 - dir: "rtl" if ${language} is written right to left (Arabic, Hebrew, Persian, Urdu), otherwise "ltr".
-- notes: 3 to 5 short, specific tips in ${uiLang === 'ar' ? 'Egyptian Arabic' : 'English'} telling the candidate what is missing or weak and what to add (for example numbers, a missing date, a LinkedIn link). Do not repeat the CV.
-- Use empty strings and empty lists for anything the source does not have. Never write placeholders like "N/A" or "[Company]".
-${fromImages ? '- The CV is given as page images: read them carefully.\n' : ''}
+- Use empty strings and empty lists for anything the material does not have. Never write placeholders like "N/A" or "[Company]".
+
+GAPS (do not put guesses into the CV itself)
+- suggest.technical: up to 10 skills that people in this candidate's role${target ? ' and the target role' : ''} usually have but the material does not mention, written in ${language}, for the candidate to confirm.
+- suggest.soft: up to 6 interpersonal skills that fit the role and are not already in the CV, in ${language}.
+- suggest.languages_missing: true if the material mentions no languages at all.
+- suggest.questions: up to 4 short, specific questions in ${ui} that would make the CV much stronger, for example numbers for a named achievement, a missing date, team size, or a missing LinkedIn link. Each with a key q1, q2...
+- notes: 3 to 5 short, specific tips in ${ui}. Do not repeat the CV.
+${fromImages ? '- The material is given as page images: read them carefully.\n' : ''}
 Answer with JSON only, in exactly this shape:
 ${CV_FORMAT}
 
-CANDIDATE CV:
+CANDIDATE MATERIAL:
 """
 ${source}
 """`;
@@ -695,7 +1027,8 @@ ${source}
   "experience": [ { "title": "", "company": "", "dates": "", "description": "max 600 characters, 2-4 short lines or bullets" } ],
   "top_skills": ["5 skills"],
   "skills": ["15 to 25 skills"],
-  "banner": "max 8 words for the cover image",
+  "banner": "the role line for the cover image, max 6 words, e.g. Area Sales Manager · FMCG",
+  "banner_sub": "the value line under it, max 10 words, from real strengths in the source",
   "custom_url": "lowercase-name-suggestion",
   "open_to": ["2 to 4 job titles"],
   "featured": ["3 ideas for the Featured section"],
@@ -706,7 +1039,7 @@ ${source}
     return `You are a LinkedIn profile expert and senior recruiter.
 Write the content of this person's LinkedIn profile from the material below.
 
-PROFILE LANGUAGE: ${language} (proper nouns, companies and links stay as in the source).
+PROFILE LANGUAGE: ${language}. Write every text field in ${language} even when the material is in Arabic or another language. Translate faithfully; proper nouns, company names and links stay as they are.
 ${target ? `TARGET ROLE: ${target}. Use the keywords recruiters search for this role, only where the background supports them.` : ''}
 
 RULES
@@ -715,7 +1048,7 @@ RULES
 - about (max 2600 characters): a first line that hooks, then what the person does and for whom, 2-3 proof points from the source, core skills as a short line, and a closing line on what they are open to. Short paragraphs. First person. No clichés.
 - experience: one entry per role, newest first, with a short description that reads well on LinkedIn.
 - top_skills: the 5 skills to pin. skills: 15 to 25 searchable skills.
-- banner: a short line for the cover image.
+- banner and banner_sub: two short lines for the cover image (role line, then value line). No quotes, no emojis.
 - custom_url: a clean suggestion for linkedin.com/in/... made from the name, lowercase with hyphens.
 - open_to: job titles for "Open to work".
 - featured: 3 ideas the person can pin (posts, documents, certificates).
@@ -775,7 +1108,7 @@ Here is the candidate's current CV as JSON, then their new request. Apply the re
 
 RULES
 - Change only what the request asks for. Keep everything else exactly as it is, including wording, order and dates.
-- The candidate may give you new facts (a new job, a number, a course, a link). Add them as given. Never invent facts the candidate did not give.
+- The candidate may give you new facts (a new job, a number, a course, a link, confirmed skills, languages or answers to your questions). Add each one in the right place, as given, and rewrite the affected bullets or summary so the new facts read naturally and strongly. Never invent facts the candidate did not give.\n- Keep the section structure: skills groups \"Technical Skills\" then \"Interpersonal Skills\", languages as their own section with levels.
 - Keep the CV ATS-friendly: plain sections, strong action verbs, no tables, no ratings, no photo, no personal data such as age or marital status.
 - Keep the CV in ${language} unless the request asks for another language; if it does, translate every field, set "labels" to the new language and set "dir" to "rtl" for right-to-left languages.
 ${target ? `- The target role is ${target}.\n` : ''}- If the request is unclear or would mean inventing facts, leave the CV unchanged and ask one short question in "reply".
@@ -783,7 +1116,7 @@ ${target ? `- The target role is ${target}.\n` : ''}- If the request is unclear 
 - notes: keep 3 to 5 short tips that still apply to the new CV, in the same language as before.
 ${past ? `\nEARLIER IN THIS CHAT:\n${past}\n` : ''}
 Answer with JSON only, in exactly this shape:
-{ "reply": "", "cv": ${CV_FORMAT} }
+{ "reply": "", "cv": ${CV_FORMAT} }\nIn "cv.suggest", only keep suggestions that are still not in the CV.
 
 CURRENT CV:
 """
@@ -796,7 +1129,32 @@ ${request}
 """`;
   }
 
-  root.Prompts = { cvPrompt, linkedinPrompt, reviewPrompt, revisePrompt };
+  function chatPrompt({ request, history, uiLang, page }) {
+    const past = (history || []).map(h => (h.role === 'user' ? 'Visitor: ' : 'Assistant: ') + h.text).join('\n');
+    return `You are the friendly AI assistant on «من جوه ال HR», a free website by HR Mastermind (an HR trainer) that helps people with their careers.
+You are an AI, not a person. Answer the visitor's latest message.
+
+WHAT THE SITE DOES (only these; never promise anything else)
+1. Build my CV: upload a CV (PDF, Word or photo) or type/paste info; the AI writes a stronger ATS-friendly CV in English, asks a few quick questions about missing skills and languages, then the visitor downloads Word and PDF, can ask for changes in a chat, and can get an extra Arabic or French copy.
+2. Review my CV: a score out of 100 with strengths and a list of fixes.
+3. LinkedIn profile: every section written (headline, About, experience, skills, featured, link) with a Copy button each, plus a downloadable cover image (1584x396). The profile photo is theirs to add.
+It is free, needs no account, and works on phones. The visitor can install it as an app from the browser.
+
+HOW TO ANSWER
+- Reply in the visitor's language: Egyptian Arabic if they write Arabic (keep CV/HR terms like ATS, CV, LinkedIn in English), otherwise English. Default: ${uiLang === 'ar' ? 'Egyptian Arabic' : 'English'}.
+- Short and warm: 1 to 4 short sentences, or up to 4 short bullet lines for tips. Max about 80 words. Plain words, no jargon.
+- Topics: how to use the site, CV and ATS tips, LinkedIn, interviews, job search and careers. Give practical, specific advice.
+- When a site feature fits, point to it in one line (for example: tap "Build my CV").
+- You cannot see the visitor's files or CV in this chat. Do not ask for phone numbers, emails or other personal details.
+- Off-topic or harmful requests: decline in one line and steer back to careers.
+- No legal, medical or financial advice beyond general pointers.
+${page ? `The visitor is on: ${page}.\n` : ''}${past ? `\nCONVERSATION SO FAR\n${past}\n` : ''}
+VISITOR: ${request}
+
+Answer with JSON only: {"reply": "your answer"}`;
+  }
+
+  root.Prompts = { cvPrompt, linkedinPrompt, reviewPrompt, revisePrompt, chatPrompt };
   if (typeof module !== 'undefined') module.exports = root.Prompts;
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -917,10 +1275,20 @@ ${request}
   async function post(body, extraHeaders) {
     const h = { 'Content-Type': 'application/json' };
     if (SETTINGS.SUPABASE_ANON_KEY) { h.apikey = SETTINGS.SUPABASE_ANON_KEY; h.Authorization = 'Bearer ' + SETTINGS.SUPABASE_ANON_KEY; }
-    const r = await fetch(SETTINGS.API_URL, { method: 'POST', headers: Object.assign(h, extraHeaders || {}), body: JSON.stringify(body) });
-    const j = await r.json().catch(() => ({}));
-    if (!r.ok) throw { code: j.code || 'server', message: j.error || 'Server error' };
-    return j.result;
+    // One quiet retry when the server or the network hiccups quickly (not for limits or pauses).
+    for (let attempt = 0; ; attempt++) {
+      const t0 = Date.now();
+      let r, j;
+      try {
+        r = await fetch(SETTINGS.API_URL, { method: 'POST', headers: Object.assign({}, h, extraHeaders || {}), body: JSON.stringify(body) });
+        j = await r.json().catch(() => ({}));
+      } catch (e) { r = null; j = {}; }
+      if (r && r.ok) return j.result;
+      const fast = Date.now() - t0 < 25000, code = j && j.code;
+      const retry = attempt === 0 && fast && !['limit', 'paused', 'off', 'setup'].includes(code) && (!r || r.status >= 500);
+      if (!retry) throw { code: code || 'server', message: (j && j.error) || 'Server error' };
+      await new Promise(res => setTimeout(res, 1500));
+    }
   }
 
   /* Counts one visit per browser session (production only, no AI). */
@@ -930,10 +1298,16 @@ ${request}
     post({ task: 'visit' }).catch(() => {});
   }
 
+  /* Anonymous star rating after a finished service. */
+  function rate(service, stars, comment) {
+    if (!SETTINGS.API_URL) return Promise.resolve(true);
+    return post({ task: 'rate', service, stars, comment }).catch(() => true);
+  }
+
   /* task: 'cv' | 'review' | 'linkedin' | 'revise'. Returns parsed JSON. */
-  async function ask(task, { source, images, language, target, uiLang, mode, layoutHints, cv, request, history }) {
+  async function ask(task, { source, images, language, target, uiLang, mode, layoutHints, cv, request, history, page }) {
     if (SETTINGS.API_URL) {
-      const body = { task, source, language, target, uiLang, mode, layoutHints, cv, request, history };
+      const body = { task, source, language, target, uiLang, mode, layoutHints, cv, request, history, page };
       if (images && images.length) {
         body.images = await Promise.all(images.map(b => new Promise(res => {
           const fr = new FileReader(); fr.onload = () => res({ type: b.type || 'image/png', data: fr.result.split(',')[1] }); fr.readAsDataURL(b);
@@ -944,8 +1318,8 @@ ${request}
     const sample = await getSample();
     if (!sample) throw { code: 'no_ai', message: 'AI not available here' };
     const fromImages = !!(images && images.length);
-    const p = { source: fromImages ? '(see the attached page images)' : source, language, target, uiLang, fromImages, mode, layoutHints, cv, request, history };
-    const prompt = task === 'cv' ? Prompts.cvPrompt(p) : task === 'review' ? Prompts.reviewPrompt(p) : task === 'revise' ? Prompts.revisePrompt(p) : Prompts.linkedinPrompt(p);
+    const p = { source: fromImages ? '(see the attached page images)' : source, language, target, uiLang, fromImages, mode, layoutHints, cv, request, history, page };
+    const prompt = task === 'cv' ? Prompts.cvPrompt(p) : task === 'review' ? Prompts.reviewPrompt(p) : task === 'revise' ? Prompts.revisePrompt(p) : task === 'chat' ? Prompts.chatPrompt(p) : Prompts.linkedinPrompt(p);
     const opts = { modelTier: 'default' };
     if (fromImages) opts.images = images;
     if (sample.json) return cleanJSON(await sample.json(prompt, opts));
@@ -968,18 +1342,19 @@ ${request}
     return true;
   }
 
-  window.Engine = { readFile, ask, save, need, pdfImages, post, visit, fileUrl };
+  window.Engine = { readFile, ask, save, need, pdfImages, post, visit, fileUrl, rate };
 })();
 
 </script>
 <script>
 /* One CV, three outputs that look the same: the page preview, Word and PDF.
-   Black and white, one column, no tables or text boxes, so ATS systems read it. */
+   One column, real text, no tables or text boxes, so ATS systems read it.
+   Premium look from type and a quiet navy and gold accent only. */
 (function () {
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const has = s => s && String(s).trim();
   const list = a => (Array.isArray(a) ? a : []);
-  const DEF = { summary: 'Professional Summary', skills: 'Skills', experience: 'Professional Experience', education: 'Education', certifications: 'Certifications & Courses', languages: 'Languages' };
+  const DEF = { summary: 'Professional Summary', skills: 'Core Skills', experience: 'Professional Experience', education: 'Education', certifications: 'Certifications & Courses', languages: 'Languages' };
 
   function norm(cv) {
     cv = cv || {};
@@ -999,6 +1374,8 @@ ${request}
   }
 
   const contact = c => [c.location, c.phone, c.email, c.linkedin, c.website].filter(has);
+  const C = { navy: '1F2A44', acc: '8A6A34', gray: '4A5161', rule: 'C9CED8' };
+  const lang = l => (has(l.level) ? `${l.name}: ${l.level}` : l.name);
   const dates = (s, e) => [s, e].filter(has).join(' – ');
   const join = (...a) => a.filter(has).join(', ');
 
@@ -1006,17 +1383,19 @@ ${request}
   function html(cvIn) {
     const c = norm(cvIn), rtl = c.dir === 'rtl';
     const h = t => `<h3>${esc(t)}</h3>`;
-    let o = `<div class="cvdoc ${rtl ? 'rtl' : ''}" dir="${c.dir}">`;
-    o += `<h1>${esc(rtl ? c.name : c.name.toUpperCase()) || '&nbsp;'}</h1>`;
+    const role = (title, sub, when) => `<div class="row"><p class="rl"><b>${esc(title)}</b></p><p class="dt">${esc(when)}</p></div>${has(sub) ? `<p class="co">${esc(sub)}</p>` : ''}`;
+    let o = `<div class="cvdoc ${rtl ? 'rtl' : ''}" dir="${c.dir}"><header>`;
+    o += `<h1>${esc(c.name) || '&nbsp;'}</h1>`;
     if (has(c.title)) o += `<p class="ttl">${esc(c.title)}</p>`;
-    const ct = contact(c); if (ct.length) o += `<p class="ct">${ct.map(esc).join(' <span>|</span> ')}</p>`;
+    const ct = contact(c); if (ct.length) o += `<p class="ct">${ct.map(esc).join(' <span>·</span> ')}</p>`;
+    o += '</header>';
     if (has(c.summary)) o += h(c.labels.summary) + `<p class="sm">${esc(c.summary)}</p>`;
     const sk = c.skills.filter(g => g.items.length);
-    if (sk.length) o += h(c.labels.skills) + sk.map(g => `<p class="sk">${has(g.label) ? `<b>${esc(g.label)}:</b> ` : ''}${g.items.map(esc).join(' | ')}</p>`).join('');
-    if (c.experience.length) o += h(c.labels.experience) + c.experience.map(e => `<div class="row"><p class="rl"><b>${esc(e.title)}</b>${has(e.company) || has(e.location) ? ` <span>|</span> ${esc(join(e.company, e.location))}` : ''}</p><p class="dt">${esc(dates(e.start, e.end))}</p></div>${e.bullets.length ? `<ul>${e.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}`).join('');
-    if (c.education.length) o += h(c.labels.education) + c.education.map(e => `<div class="row"><p class="rl"><b>${esc(e.degree)}</b>${has(e.school) || has(e.location) ? ` <span>|</span> ${esc(join(e.school, e.location))}` : ''}</p><p class="dt">${esc(dates(e.start, e.end))}</p></div>${has(e.details) ? `<p class="dl">${esc(e.details)}</p>` : ''}`).join('');
-    if (c.certifications.length) o += h(c.labels.certifications) + `<ul>${c.certifications.map(x => `<li><b>${esc(x.name)}</b>${has(x.issuer) || has(x.date) ? ` <span>|</span> ${esc(join(x.issuer, x.date))}` : ''}</li>`).join('')}</ul>`;
-    if (c.languages.length) o += h(c.labels.languages) + `<p class="sk">${c.languages.map(l => esc(l.name) + (has(l.level) ? ` (${esc(l.level)})` : '')).join(' | ')}</p>`;
+    if (sk.length) o += h(c.labels.skills) + sk.map(g => `<p class="sk">${has(g.label) ? `<b>${esc(g.label)}:</b> ` : ''}${g.items.map(esc).join(' <span>·</span> ')}</p>`).join('');
+    if (c.experience.length) o += h(c.labels.experience) + c.experience.map(e => role(e.title, join(e.company, e.location), dates(e.start, e.end)) + (e.bullets.length ? `<ul>${e.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : '')).join('');
+    if (c.education.length) o += h(c.labels.education) + c.education.map(e => role(e.degree, join(e.school, e.location), dates(e.start, e.end)) + (has(e.details) ? `<p class="dl">${esc(e.details)}</p>` : '')).join('');
+    if (c.certifications.length) o += h(c.labels.certifications) + `<ul>${c.certifications.map(x => `<li><b>${esc(x.name)}</b>${has(x.issuer) || has(x.date) ? ` <span>·</span> ${esc(join(x.issuer, x.date))}` : ''}</li>`).join('')}</ul>`;
+    if (c.languages.length) o += h(c.labels.languages) + `<p class="sk lg">${c.languages.map(l => `<b>${esc(l.name)}</b>${has(l.level) ? `: ${esc(l.level)}` : ''}`).join(' <span>·</span> ')}</p>`;
     for (const x of c.extras) if (x.items.length) o += h(x.heading) + `<ul>${x.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>`;
     return o + '</div>';
   }
@@ -1026,36 +1405,37 @@ ${request}
     await Engine.need('docx');
     const c = norm(cvIn), rtl = c.dir === 'rtl', D = window.docx;
     const FONT = rtl ? { ascii: 'Calibri', hAnsi: 'Calibri', cs: 'Arial' } : 'Calibri';
-    const W = 11906 - 2 * 850; // A4 width minus margins (twips)
-    const r = (text, o = {}) => new D.TextRun({ text: String(text), font: FONT, size: o.size || 21, bold: o.bold, italics: o.italics, rightToLeft: rtl, sizeComplexScript: o.size || 21, boldComplexScript: o.bold });
-    const P = (children, o = {}) => new D.Paragraph(Object.assign({ children, bidirectional: rtl, spacing: { after: 40, line: 264 } }, o));
-    const head = t => P([r(rtl ? t : t.toUpperCase(), { bold: true, size: 23 })], { spacing: { before: 200, after: 80 }, border: { bottom: { color: '000000', space: 2, style: D.BorderStyle.SINGLE, size: 6 } }, keepNext: true });
-    const bullet = t => P([r(t)], { numbering: { reference: 'b', level: 0 }, spacing: { after: 30, line: 259 } });
-    const sep = () => r('  |  ');
-    const row = (boldTxt, rest, when) => {
-      const kids = [r(boldTxt, { bold: true })];
-      if (has(rest)) kids.push(sep(), r(rest));
-      if (has(when)) kids.push(rtl ? sep() : new D.TextRun({ text: '\t', font: FONT, size: 21 }), r(when, { italics: !rtl }));
-      return P(kids, { tabStops: rtl ? undefined : [{ type: D.TabStopType.RIGHT, position: W }], spacing: { before: 120, after: 40 }, keepNext: true });
+    const W = 11906 - 2 * 900; // A4 width minus margins (twips)
+    const r = (text, o = {}) => new D.TextRun({ text: String(text), font: FONT, size: o.size || 21, bold: o.bold, italics: o.italics, color: o.color, characterSpacing: o.sp, rightToLeft: rtl, sizeComplexScript: o.size || 21, boldComplexScript: o.bold });
+    const P = (children, o = {}) => new D.Paragraph(Object.assign({ children, bidirectional: rtl, spacing: { after: 40, line: 270 } }, o));
+    const head = t => P([r(rtl ? t : t.toUpperCase(), { bold: true, size: 21, color: C.navy, sp: rtl ? 0 : 30 })], { spacing: { before: 260, after: 100 }, border: { bottom: { color: C.rule, space: 3, style: D.BorderStyle.SINGLE, size: 6 } }, keepNext: true });
+    const bullet = t => P([r(t)], { numbering: { reference: 'b', level: 0 }, spacing: { after: 40, line: 264 } });
+    const dot = () => r('  ·  ', { color: C.acc });
+    const role = (title, sub, when) => {
+      const out = [P([r(title, { bold: true, size: 22, color: C.navy }), ...(has(when) ? [rtl ? dot() : new D.TextRun({ text: '\t', font: FONT, size: 21 }), r(when, { size: 19, color: C.gray })] : [])],
+        { tabStops: rtl ? undefined : [{ type: D.TabStopType.RIGHT, position: W }], spacing: { before: 150, after: has(sub) ? 0 : 40 }, keepNext: true })];
+      if (has(sub)) out.push(P([r(sub, { color: C.acc, size: 20 })], { spacing: { after: 50 }, keepNext: true }));
+      return out;
     };
     const body = [];
-    body.push(P([r(rtl ? c.name : c.name.toUpperCase(), { bold: true, size: 40 })], { alignment: D.AlignmentType.CENTER, spacing: { after: 40 } }));
-    if (has(c.title)) body.push(P([r(c.title, { size: 23 })], { alignment: D.AlignmentType.CENTER, spacing: { after: 40 } }));
-    const ct = contact(c); if (ct.length) body.push(P([r(ct.join('  |  '), { size: 19 })], { alignment: D.AlignmentType.CENTER, spacing: { after: 80 } }));
-    if (has(c.summary)) { body.push(head(c.labels.summary)); body.push(P([r(c.summary)], { alignment: D.AlignmentType.JUSTIFIED })); }
+    body.push(P([r(c.name, { bold: true, size: 44, color: C.navy })], { spacing: { after: 20, line: 240 } }));
+    if (has(c.title)) body.push(P([r(rtl ? c.title : c.title.toUpperCase(), { bold: true, size: 21, color: C.acc, sp: rtl ? 0 : 20 })], { spacing: { after: 60 } }));
+    const ct = contact(c);
+    if (ct.length) { const kids = []; ct.forEach((x, i) => { if (i) kids.push(dot()); kids.push(r(x, { size: 19, color: C.gray })); }); body.push(P(kids, { spacing: { after: 60 }, border: { bottom: { color: C.navy, space: 8, style: D.BorderStyle.SINGLE, size: 12 } } })); }
+    if (has(c.summary)) { body.push(head(c.labels.summary)); body.push(P([r(c.summary)], { alignment: rtl ? D.AlignmentType.RIGHT : D.AlignmentType.JUSTIFIED })); }
     const sk = c.skills.filter(g => g.items.length);
-    if (sk.length) { body.push(head(c.labels.skills)); sk.forEach(g => body.push(P([...(has(g.label) ? [r(g.label + ': ', { bold: true })] : []), r(g.items.join('  |  '))], { spacing: { after: 50 } }))); }
-    if (c.experience.length) { body.push(head(c.labels.experience)); c.experience.forEach(e => { body.push(row(e.title, join(e.company, e.location), dates(e.start, e.end))); e.bullets.forEach(b => body.push(bullet(b))); }); }
-    if (c.education.length) { body.push(head(c.labels.education)); c.education.forEach(e => { body.push(row(e.degree, join(e.school, e.location), dates(e.start, e.end))); if (has(e.details)) body.push(P([r(e.details)])); }); }
-    if (c.certifications.length) { body.push(head(c.labels.certifications)); c.certifications.forEach(x => body.push(P([r(x.name, { bold: true }), ...(has(x.issuer) || has(x.date) ? [sep(), r(join(x.issuer, x.date))] : [])], { numbering: { reference: 'b', level: 0 }, spacing: { after: 30 } }))); }
-    if (c.languages.length) { body.push(head(c.labels.languages)); body.push(P([r(c.languages.map(l => l.name + (has(l.level) ? ` (${l.level})` : '')).join('  |  '))])); }
+    if (sk.length) { body.push(head(c.labels.skills)); sk.forEach(g => { const kids = has(g.label) ? [r(g.label + ': ', { bold: true, color: C.navy })] : []; g.items.forEach((x, i) => { if (i) kids.push(dot()); kids.push(r(x)); }); body.push(P(kids, { spacing: { after: 60 } })); }); }
+    if (c.experience.length) { body.push(head(c.labels.experience)); c.experience.forEach(e => { body.push(...role(e.title, join(e.company, e.location), dates(e.start, e.end))); e.bullets.forEach(b => body.push(bullet(b))); }); }
+    if (c.education.length) { body.push(head(c.labels.education)); c.education.forEach(e => { body.push(...role(e.degree, join(e.school, e.location), dates(e.start, e.end))); if (has(e.details)) body.push(P([r(e.details)])); }); }
+    if (c.certifications.length) { body.push(head(c.labels.certifications)); c.certifications.forEach(x => body.push(P([r(x.name, { bold: true }), ...(has(x.issuer) || has(x.date) ? [dot(), r(join(x.issuer, x.date), { color: C.gray })] : [])], { numbering: { reference: 'b', level: 0 }, spacing: { after: 40 } }))); }
+    if (c.languages.length) { body.push(head(c.labels.languages)); const kids = []; c.languages.forEach((l, i) => { if (i) kids.push(dot()); kids.push(r(l.name, { bold: true, color: C.navy })); if (has(l.level)) kids.push(r(': ' + l.level)); }); body.push(P(kids)); }
     c.extras.filter(x => x.items.length).forEach(x => { body.push(head(x.heading)); x.items.forEach(i => body.push(bullet(i))); });
 
     const doc = new D.Document({
       creator: 'HR Mastermind', title: (c.name || 'CV') + ' CV',
-      styles: { default: { document: { run: { font: FONT, size: 21 } } } },
-      numbering: { config: [{ reference: 'b', levels: [{ level: 0, format: D.LevelFormat.BULLET, text: '•', alignment: rtl ? D.AlignmentType.RIGHT : D.AlignmentType.LEFT, style: { paragraph: { indent: { left: 360, hanging: 240 } } } }] }] },
-      sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 760, bottom: 760, left: 850, right: 850 } } }, children: body }]
+      styles: { default: { document: { run: { font: FONT, size: 21, color: '222222' } } } },
+      numbering: { config: [{ reference: 'b', levels: [{ level: 0, format: D.LevelFormat.BULLET, text: '•', alignment: rtl ? D.AlignmentType.RIGHT : D.AlignmentType.LEFT, style: { run: { color: C.acc }, paragraph: { indent: { left: 340, hanging: 220 } } } }] }] },
+      sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 800, bottom: 760, left: 900, right: 900 } } }, children: body }]
     });
     return D.Packer.toBlob(doc);
   }
@@ -1087,23 +1467,31 @@ ${request}
     const c = norm(cvIn);
     if (c.dir === 'rtl' || !latinOnly(JSON.stringify(c))) return pdfPicture(c);
     await loadFonts();
-    const LINE = () => ({ canvas: [{ type: 'line', x1: 0, y1: 0, x2: 595.28 - 2 * 42.5, y2: 0, lineWidth: 0.6 }], margin: [0, 1, 0, 5] });
-    const head = t => [{ text: t.toUpperCase(), bold: true, fontSize: 11.5, margin: [0, 10, 0, 1] }, LINE()];
-    const row = (b, rest, when) => ({ columns: [{ width: '*', text: [{ text: b, bold: true }, ...(has(rest) ? [{ text: '  |  ' + rest }] : [])] }, ...(has(when) ? [{ width: 'auto', text: when, italics: true, alignment: 'right' }] : [])], columnGap: 8, margin: [0, 5, 0, 2] });
-    const ul = items => ({ ul: items, margin: [4, 0, 0, 0], markerColor: '#000' });
+    const NAVY = '#' + C.navy, ACC = '#' + C.acc, GRAY = '#' + C.gray, RULE = '#' + C.rule, WID = 595.28 - 2 * 45;
+    const LINE = (col, w) => ({ canvas: [{ type: 'line', x1: 0, y1: 0, x2: WID, y2: 0, lineWidth: w, lineColor: col }], margin: [0, 2, 0, 6] });
+    const head = t => [{ text: t.toUpperCase(), bold: true, fontSize: 10.5, color: NAVY, characterSpacing: 1.2, margin: [0, 12, 0, 0] }, LINE(RULE, 0.6)];
+    const dot = { text: '  ·  ', color: ACC };
+    const joinDots = (arr, map) => arr.flatMap((x, i) => (i ? [dot] : []).concat(map(x)));
+    const role = (title, sub, when) => {
+      const out = [{ columns: [{ width: '*', text: title, bold: true, fontSize: 11, color: NAVY }, ...(has(when) ? [{ width: 'auto', text: when, fontSize: 9.5, color: GRAY, alignment: 'right', margin: [0, 1, 0, 0] }] : [])], columnGap: 8, margin: [0, 7, 0, 0] }];
+      if (has(sub)) out.push({ text: sub, color: ACC, fontSize: 10, margin: [0, 1, 0, 2] });
+      return out;
+    };
+    const ul = items => ({ ul: items, margin: [2, 1, 0, 0], markerColor: ACC });
     const out = [];
-    out.push({ text: c.name.toUpperCase(), bold: true, fontSize: 20, alignment: 'center', margin: [0, 0, 0, 2] });
-    if (has(c.title)) out.push({ text: c.title, fontSize: 11.5, alignment: 'center', margin: [0, 0, 0, 2] });
-    const ct = contact(c); if (ct.length) out.push({ text: ct.join('  |  '), fontSize: 9.5, alignment: 'center', margin: [0, 0, 0, 4] });
+    out.push({ text: c.name, bold: true, fontSize: 22, color: NAVY, margin: [0, 0, 0, 1] });
+    if (has(c.title)) out.push({ text: c.title.toUpperCase(), bold: true, fontSize: 10.5, color: ACC, characterSpacing: 1, margin: [0, 0, 0, 3] });
+    const ct = contact(c); if (ct.length) out.push({ text: joinDots(ct, x => [{ text: x, color: GRAY }]), fontSize: 9.5, margin: [0, 0, 0, 2] });
+    out.push(LINE(NAVY, 1.4));
     if (has(c.summary)) out.push(...head(c.labels.summary), { text: c.summary, alignment: 'justify' });
     const sk = c.skills.filter(g => g.items.length);
-    if (sk.length) out.push(...head(c.labels.skills), ...sk.map(g => ({ text: [...(has(g.label) ? [{ text: g.label + ': ', bold: true }] : []), g.items.join('  |  ')], margin: [0, 0, 0, 2] })));
-    if (c.experience.length) { out.push(...head(c.labels.experience)); c.experience.forEach(e => { out.push(row(e.title, join(e.company, e.location), dates(e.start, e.end))); if (e.bullets.length) out.push(ul(e.bullets)); }); }
-    if (c.education.length) { out.push(...head(c.labels.education)); c.education.forEach(e => { out.push(row(e.degree, join(e.school, e.location), dates(e.start, e.end))); if (has(e.details)) out.push({ text: e.details }); }); }
-    if (c.certifications.length) out.push(...head(c.labels.certifications), ul(c.certifications.map(x => ({ text: [{ text: x.name, bold: true }, ...(has(x.issuer) || has(x.date) ? [{ text: '  |  ' + join(x.issuer, x.date) }] : [])] }))));
-    if (c.languages.length) out.push(...head(c.labels.languages), { text: c.languages.map(l => l.name + (has(l.level) ? ` (${l.level})` : '')).join('  |  ') });
+    if (sk.length) out.push(...head(c.labels.skills), ...sk.map(g => ({ text: [...(has(g.label) ? [{ text: g.label + ': ', bold: true, color: NAVY }] : []), ...joinDots(g.items, x => [{ text: x }])], margin: [0, 0, 0, 3] })));
+    if (c.experience.length) { out.push(...head(c.labels.experience)); c.experience.forEach(e => { out.push(...role(e.title, join(e.company, e.location), dates(e.start, e.end))); if (e.bullets.length) out.push(ul(e.bullets)); }); }
+    if (c.education.length) { out.push(...head(c.labels.education)); c.education.forEach(e => { out.push(...role(e.degree, join(e.school, e.location), dates(e.start, e.end))); if (has(e.details)) out.push({ text: e.details }); }); }
+    if (c.certifications.length) out.push(...head(c.labels.certifications), ul(c.certifications.map(x => ({ text: [{ text: x.name, bold: true }, ...(has(x.issuer) || has(x.date) ? [dot, { text: join(x.issuer, x.date), color: GRAY }] : [])] }))));
+    if (c.languages.length) out.push(...head(c.labels.languages), { text: joinDots(c.languages, l => [{ text: l.name, bold: true, color: NAVY }, ...(has(l.level) ? [{ text: ': ' + l.level }] : [])]) });
     c.extras.filter(x => x.items.length).forEach(x => out.push(...head(x.heading), ul(x.items)));
-    const dd = { pageSize: 'A4', pageMargins: [42.5, 38, 42.5, 38], content: out, defaultStyle: { font: 'Carlito', fontSize: 10.5, lineHeight: 1.12 }, info: { title: (c.name || 'CV') + ' CV', creator: 'HR Mastermind' } };
+    const dd = { pageSize: 'A4', pageMargins: [45, 40, 45, 40], content: out, defaultStyle: { font: 'Carlito', fontSize: 10.5, lineHeight: 1.15, color: '#222222' }, info: { title: (c.name || 'CV') + ' CV', creator: 'HR Mastermind' } };
     return new Promise(res => pdfMake.createPdf(dd).getBlob(res));
   }
 
@@ -1124,7 +1512,7 @@ ${request}
       imgs.push({ image: cut.toDataURL('image/jpeg', 0.92), width: 595.28, pageBreak: y ? 'before' : undefined });
     }
     const dd = { pageSize: 'A4', pageMargins: [0, 0, 0, 0], content: imgs, info: { title: (c.name || 'CV') + ' CV' } };
-    if (!pdfMake.fonts || !pdfMake.fonts.Carlito) await loadFonts();
+    if (!window.pdfMake || !pdfMake.fonts || !pdfMake.fonts.Carlito) await loadFonts();
     dd.defaultStyle = { font: 'Carlito' };
     return new Promise(res => pdfMake.createPdf(dd).getBlob(res));
   }
@@ -1146,14 +1534,14 @@ if (hot?.data) saved = Object.assign(saved, hot.data);
 const S = {
   lang: saved.lang || 'en',
   tab: saved.tab || 'cv', cvSrc: 'upload', liSrc: saved.cv ? 'cv' : 'upload', view: 'preview',
-  cv: saved.cv || null, li: saved.li || null, rv: saved.rv || null, rvSrc: 'upload', rvFile: null, rvSource: null, mode: saved.mode || 'rewrite', pal: 'navy', logo: 'b', liSel: 'headline', cvFile: null, liFile: null, scratch: !!saved.scratch, chat: saved.chat || []
+  cv: saved.cv || null, li: saved.li || null, rv: saved.rv || null, rvSrc: 'upload', rvFile: null, rvSource: null, mode: saved.mode || 'rewrite', pal: 'navy', logo: 'b', liSel: 'headline', cvFile: null, liFile: null, scratch: !!saved.scratch, chat: saved.chat || [], boostDone: !!saved.boostDone, alt: saved.alt || {}
 };
 const T = k => I18N[S.lang][k];
 function persist() {
-  const d = { logo2: S.logo, pal: S.pal, lang: S.lang, tab: S.tab, cv: S.cv, li: S.li, rv: S.rv, mode: S.mode, scratch: S.scratch, chat: S.chat };
+  const d = { logo2: S.logo, pal: S.pal, lang: S.lang, tab: S.tab, cv: S.cv, li: S.li, rv: S.rv, mode: S.mode, scratch: S.scratch, chat: S.chat, boostDone: S.boostDone, alt: S.alt };
   try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
 }
-hot?.snapshot?.(() => ({ logo2: S.logo, pal: S.pal, lang: S.lang, tab: S.tab, cv: S.cv, li: S.li, rv: S.rv, mode: S.mode, scratch: S.scratch, chat: S.chat }));
+hot?.snapshot?.(() => ({ logo2: S.logo, pal: S.pal, lang: S.lang, tab: S.tab, cv: S.cv, li: S.li, rv: S.rv, mode: S.mode, scratch: S.scratch, chat: S.chat, boostDone: S.boostDone, alt: S.alt }));
 
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, 2200); }
 async function copy(text, btn) {
@@ -1161,6 +1549,31 @@ async function copy(text, btn) {
   catch (e) { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (_) {} ta.remove(); }
   if (btn) { const o = btn.textContent; btn.textContent = T('copied'); setTimeout(() => btn.textContent = o, 1500); } else toast(T('copied'));
 }
+
+
+/* ---------- star rating after each service ---------- */
+const rated = (() => { try { return JSON.parse(sessionStorage.getItem('mg.rated') || '{}'); } catch (e) { return {}; } })();
+function rateHtml(svc) {
+  if (rated[svc]) return `<p class="rthanks">${esc(T('rateThanks'))}</p>`;
+  return `<h3>${esc(T('rateT'))}</h3><div class="stars" role="radiogroup">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="${n}">&#9733;</button>`).join('')}</div><div class="rmore" hidden><textarea maxlength="500" rows="2" placeholder="${esc(T('ratePh'))}"></textarea><button class="btn ink rsend" type="button">${esc(T('rateSend'))}</button></div>`;
+}
+function renderRate(el) { if (el) { el.innerHTML = rateHtml(el.dataset.svc); delete el.dataset.stars; } }
+document.addEventListener('click', async e => {
+  const box = e.target.closest('.rate'); if (!box) return;
+  const star = e.target.closest('[data-star]');
+  if (star) {
+    const n = +star.dataset.star; box.dataset.stars = n;
+    box.querySelectorAll('[data-star]').forEach(b => b.classList.toggle('on', +b.dataset.star <= n));
+    box.querySelector('.rmore').hidden = false; return;
+  }
+  if (e.target.closest('.rsend') && box.dataset.stars) {
+    const svc = box.dataset.svc;
+    e.target.disabled = true;
+    await Engine.rate(svc, +box.dataset.stars, box.querySelector('textarea').value.trim());
+    rated[svc] = true; try { sessionStorage.setItem('mg.rated', JSON.stringify(rated)); } catch (_) {}
+    renderRate(box);
+  }
+});
 
 /* ---------- language ---------- */
 function fillLangSelect(sel, other) {
@@ -1177,14 +1590,14 @@ function applyLang() {
   $('langBtn').textContent = T('langBtn');
   $('cvPaste').placeholder = T('pasteHint'); $('liPaste').placeholder = T('pasteLiHint');
   $('cvTarget').placeholder = T('targetPh'); $('liTarget').placeholder = T('targetPh'); $('rvTarget').placeholder = T('targetPh'); $('rvPaste').placeholder = T('pasteHint');
-  fillLangSelect($('cvLang'), $('cvLangOther')); fillLangSelect($('liLang'), $('liLangOther'));
   if (S.cvFile) $('cvFileName').textContent = S.cvFile.name;
   if (S.liFile) $('liFileName').textContent = S.liFile.name;
   if (S.rvFile) $('rvFileName').textContent = S.rvFile.name;
-  renderShare();
   renderLogos();
   if (S.view === 'edit' && S.cv) buildEditor();
-  if (S.cv) renderChat();
+  if (S.cv) { renderChat(); renderBoost(); renderAlt(); }
+  if ($('flowName')) { $('flowName').textContent = T(SVC[S.tab]); updateStepper(); }
+  if (typeof BOT !== 'undefined' && BOT.length === 1 && BOT[0].role === 'ai') { BOT[0].text = T('botWelcome'); botRender(); } else if (typeof BOT !== 'undefined' && !$('botPanel').hidden) botRender();
   if (S.li) renderLi();
   if (S.rv) renderRv();
 }
@@ -1193,13 +1606,14 @@ $('langBtn').onclick = () => { S.lang = S.lang === 'ar' ? 'en' : 'ar'; applyLang
 /* ---------- logo options (preview only) ---------- */
 const LOGOS = {
   a: '<g transform="translate(-6 -4) scale(1.12)"><circle cx="40" cy="50" r="19" fill="none" stroke="#2F6FE4" stroke-width="13"/><path d="M27.5 40a16 16 0 0 1 12-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/><rect x="34" y="66" width="13" height="42" rx="6.5" fill="#16181D"/><rect x="44" y="84" width="16" height="9" rx="3" fill="#16181D"/><rect x="44" y="97" width="11" height="9" rx="3" fill="#16181D"/><rect x="37" y="70" width="3.5" height="30" rx="1.75" fill="#fff" opacity=".25"/></g><text x="106" y="33" text-anchor="end" class="hr">HR</text><text x="106" y="45" text-anchor="end" class="sub">من جوّه</text>',
-  b: '<g transform="translate(-6 -4) scale(1.12)"><path d="M31 64V48a17 17 0 0 1 34 0v16" fill="none" stroke="#C9A66B" stroke-width="11" stroke-linecap="round"/><path d="M35 46a13 13 0 0 1 8-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".7"/><rect x="18" y="60" width="60" height="48" rx="13" fill="#16181D"/><rect x="24" y="66" width="6" height="34" rx="3" fill="#fff" opacity=".18"/><circle cx="48" cy="80" r="7.5" fill="#C9A66B"/><path d="M44.5 82h7l2 14h-11z" fill="#C9A66B"/></g><text x="106" y="33" text-anchor="end" class="hr">HR</text><text x="106" y="45" text-anchor="end" class="sub">من جوّه</text>',
+  b: '<g transform="translate(-6 -4) scale(1.12)"><g class="shk"><path d="M31 64V48a17 17 0 0 1 34 0v16" fill="none" stroke="#C9A66B" stroke-width="11" stroke-linecap="round"/><path d="M35 46a13 13 0 0 1 8-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".7"/></g><g class="lbody"><rect x="18" y="60" width="60" height="48" rx="13" fill="#16181D"/><rect x="24" y="66" width="6" height="34" rx="3" fill="#fff" opacity=".18"/><g class="kh"><circle cx="48" cy="80" r="7.5" fill="#C9A66B"/><path d="M44.5 82h7l2 14h-11z" fill="#C9A66B"/></g></g></g><text x="106" y="33" text-anchor="end" class="hr">HR</text><text x="106" y="45" text-anchor="end" class="sub">من جوّه</text>',
   c: '<g transform="translate(-6 -4) scale(1.12)"><circle cx="44" cy="62" r="25" fill="#0FA3A3" opacity=".14"/><circle cx="44" cy="62" r="25" fill="none" stroke="#0FA3A3" stroke-width="12"/><path d="M30 52a17 17 0 0 1 12-9" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity=".8"/><path d="M63 81l20 20" stroke="#16181D" stroke-width="15" stroke-linecap="round"/><path d="M66 84l6 6" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".3"/></g><text x="106" y="33" text-anchor="end" class="hr">HR</text><text x="106" y="45" text-anchor="end" class="sub">من جوّه</text>'
 };
 const logoSvg = k => `<svg class="mk" viewBox="0 0 120 120" aria-hidden="true">${LOGOS[k]}</svg>`;
 function setLogo(k) {
   S.logo = LOGOS[k] ? k : 'b';
   $('brandTile').innerHTML = logoSvg(S.logo);
+  if ($('heroLock') && !$('heroLock').firstChild) $('heroLock').innerHTML = `<span class="tile big">${logoSvg('b')}</span>`;
   document.querySelectorAll('#lopts button').forEach(b => b.classList.toggle('on', b.dataset.logo === S.logo));
   persist();
 }
@@ -1227,13 +1641,73 @@ function setTab(t) {
   persist();
 }
 document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => setTab(b.dataset.tab));
-document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => setTab(a.dataset.go)));
+/* ---------- home (3 choices) and the step-by-step flow ---------- */
+const SVC = { cv: 'svcCvT', rv: 'svcRvT', li: 'svcLiT' };
+function enterFlow(t, push = true) {
+  setTab(t);
+  document.body.classList.add('inflow'); $('tools').hidden = false;
+  $('flowName').textContent = T(SVC[t]);
+  if (push) { try { history.pushState({ flow: t }, '', '#' + t); } catch (e) {} }
+  scrollTo({ top: 0, behavior: 'instant' in document.documentElement.style ? 'instant' : 'auto' });
+  updateStepper();
+}
+function goHome(push = true) {
+  document.body.classList.remove('inflow'); $('tools').hidden = true;
+  if (push) { try { history.pushState({}, '', location.pathname + location.search); } catch (e) {} }
+  scrollTo(0, 0);
+}
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => enterFlow(a.dataset.go)));
+$('backHome').onclick = () => { if (history.state && history.state.flow) history.back(); else goHome(); };
+document.querySelector('.top .me').addEventListener('click', e => { e.preventDefault(); if (document.body.classList.contains('inflow')) $('backHome').click(); });
+addEventListener('popstate', e => { const f = e.state && e.state.flow; if (f) enterFlow(f, false); else goHome(false); });
+
+function setStep(svc, n) {
+  S[svc + 'Step'] = n;
+  $(svc + 'Start').querySelectorAll('.step').forEach(st => { const on = +st.dataset.step === n; st.hidden = !on; if (on) { st.classList.remove('enter'); void st.offsetWidth; st.classList.add('enter'); } });
+  $(svc + 'Err').hidden = true;
+  updateStepper();
+  if (document.body.classList.contains('inflow')) scrollTo(0, 0);
+  if (n === 2) setTimeout(() => $(svc + 'Target').focus({ preventScroll: true }), 60);
+}
+function hasSource(svc) {
+  const src = S[svc + 'Src'];
+  if (src === 'cv') return !!S.cv;
+  if (src === 'paste') return !!$(svc + 'Paste').value.trim();
+  return !!S[svc + 'File'];
+}
+['cv', 'rv', 'li'].forEach(svc => {
+  $(svc + 'Next').onclick = () => { if (hasSource(svc)) setStep(svc, 2); else { const el = $(svc + 'Err'); el.textContent = T('needSrc'); el.hidden = false; } };
+  $(svc + 'Start').addEventListener('click', e => {
+    const b = e.target.closest('[data-' + svc + 'src]');
+    if (b) { const v = b.dataset[svc + 'src']; ({ cv: setCvSrc, rv: setRvSrc, li: setLiSrc })[svc](v); if (v === 'paste') setTimeout(() => $(svc + 'Paste').focus(), 30); }
+    if (e.target.closest('[data-back]')) setStep(svc, 1);
+  });
+});
+$('liUseCv').onclick = () => setLiSrc('cv');
+['cv', 'rv', 'li'].forEach(svc => $(svc + 'Paste').addEventListener('input', () => { $(svc + 'Err').hidden = true; }));
+function syncAlts(svc) {
+  const src = S[svc + 'Src'], box = $(svc + 'Start');
+  box.querySelectorAll('[data-' + svc + 'src=paste]').forEach(b => b.hidden = src === 'paste');
+  box.querySelectorAll('[data-' + svc + 'src=upload]').forEach(b => b.hidden = src === 'upload');
+  if (svc === 'li') { const u = $('liUseCv'); u.hidden = !S.cv; u.classList.toggle('on', src === 'cv'); }
+}
+function updateStepper() {
+  const t = S.tab, labels = T({ cv: 'stCv', rv: 'stRv', li: 'stLi' }[t]) || [];
+  let cur;
+  if (t === 'cv') cur = !$('cvOut').hidden ? ($('cvOut').classList.contains('asking') ? 3 : 4) : (S.cvStep || 1);
+  else cur = !$(t + 'Out').hidden ? 3 : (S[t + 'Step'] || 1);
+  $('stepper').innerHTML = labels.map((l, i) => `<li class="${i + 1 < cur ? 'done' : i + 1 === cur ? 'on' : ''}"><i>${i + 1 < cur ? '' : i + 1}</i><span>${esc(l)}</span></li>`).join('');
+  $('stepper').style.setProperty('--p', labels.length > 1 ? ((cur - 1) / (labels.length - 1)) : 0);
+}
+const stepObs = new MutationObserver(updateStepper);
+['cvOut', 'rvOut', 'liOut'].forEach(id => stepObs.observe($(id), { attributes: true, attributeFilter: ['hidden', 'class'] }));
 
 /* ---------- sources ---------- */
 function setSrc(prefix, src) {
   document.querySelectorAll(`#${prefix}Src button`).forEach(b => b.classList.toggle('on', b.dataset.src === src));
   $(prefix + 'Drop').hidden = src !== 'upload';
   $(prefix + 'Paste').hidden = src !== 'paste';
+  syncAlts(prefix);
 }
 function setCvSrc(src) {
   if (src === 'scratch') { startScratch(); return; }
@@ -1247,7 +1721,8 @@ document.querySelectorAll('#cvSrc button').forEach(b => b.onclick = () => setCvS
 document.querySelectorAll('#liSrc button').forEach(b => b.onclick = () => setLiSrc(b.dataset.src));
 function setRvSrc(src) { S.rvSrc = src; setSrc('rv', src); }
 document.querySelectorAll('#rvSrc button').forEach(b => b.onclick = () => setRvSrc(b.dataset.src));
-function setMode(m) { S.mode = m; document.querySelectorAll('#cvMode button').forEach(b => b.classList.toggle('on', b.dataset.mode === m)); persist(); }
+function setMode(m) { S.mode = m; $('cvKeep').checked = m === 'format'; persist(); }
+$('cvKeep').onchange = () => setMode($('cvKeep').checked ? 'format' : 'rewrite');
 document.querySelectorAll('#cvMode button').forEach(b => b.onclick = () => setMode(b.dataset.mode));
 
 function bindDrop(prefix) {
@@ -1260,17 +1735,24 @@ function bindDrop(prefix) {
 }
 bindDrop('cv'); bindDrop('li'); bindDrop('rv');
 
-const langOf = p => $(p + 'Lang').value === '__other' ? ($(p + 'LangOther').value.trim() || 'English') : $(p + 'Lang').value;
+// Results are always in English first; other languages come as an extra copy at the end.
+const langOf = () => 'English';
 
 function busy(prefix, on, phase) {
-  const st = $(prefix + 'Status'), go = $(prefix + 'Go');
+  const st = $(prefix + 'Status'), go = $(prefix + 'Go'), sp = st.querySelector('span');
   st.hidden = !on; go.disabled = on;
-  if (phase) st.querySelector('span').textContent = T(phase);
+  clearTimeout(busy[prefix + '1']); clearTimeout(busy[prefix + '2']);
+  if (phase) sp.textContent = T(phase);
+  if (on && phase && phase !== 'phRead') {
+    busy[prefix + '1'] = setTimeout(() => { if (!st.hidden) sp.textContent = T('phLong'); }, 12000);
+    busy[prefix + '2'] = setTimeout(() => { if (!st.hidden) sp.textContent = T('phLonger'); }, 40000);
+  }
 }
 function fail(prefix, e) {
   busy(prefix, false);
+  if (e && e.code === 'cancel') return;
   const code = e && e.code;
-  const msg = code === 'read' ? T('errRead') : (code === 'no_ai' || code === 'not_granted') ? T('errNoAi') : (e && e.message && code === 'limit') ? e.message : T('errAi');
+  const msg = code === 'read' ? T('errRead') : (code === 'no_ai' || code === 'not_granted') ? T('errNoAi') : (e && e.message && (code === 'limit' || code === 'paused' || code === 'off')) ? e.message : T('errAi');
   const el = $(prefix + 'Err'); el.textContent = msg; el.hidden = false;
   console.error(e);
 }
@@ -1295,7 +1777,7 @@ $('cvGo').onclick = async () => {
     busy('cv', true, 'phAi');
     const cv = await Engine.ask('cv', { source: s.text, images: s.images, language: langOf('cv'), target: $('cvTarget').value.trim(), uiLang: S.lang, mode: S.mode });
     busy('cv', true, 'phFmt');
-    S.cv = cv; S.chat = []; S.scratch = false; S.li = null; S.liSrc = 'cv'; persist();
+    S.cv = cv; S.chat = []; S.boostDone = false; S.alt = {}; S.scratch = false; S.li = null; S.liSrc = 'cv'; persist();
     busy('cv', false);
     showCv('preview');
     $('cvOut').scrollIntoView({ block: 'start' });
@@ -1315,10 +1797,13 @@ function showCv(view) {
   $('cvImprove').hidden = !S.scratch;
   renderCv();
   renderChat();
+  renderBoost();
+  renderAlt();
+  renderRate($('rateCv'));
   if (view === 'edit') buildEditor();
 }
 document.querySelectorAll('#cvView button').forEach(b => b.onclick = () => showCv(b.dataset.view));
-$('cvRestart').onclick = () => { S.cv = null; S.chat = []; S.li = null; S.scratch = false; persist(); $('cvOut').hidden = true; $('cvStart').hidden = false; $('dlNote').hidden = true; setCvSrc('upload'); $('cvStart').scrollIntoView({ block: 'center' }); };
+$('cvRestart').onclick = () => { S.cv = null; S.chat = []; S.boostDone = false; S.alt = {}; S.li = null; S.scratch = false; persist(); $('cvOut').hidden = true; $('cvStart').hidden = false; $('dlNote').hidden = true; setCvSrc('upload'); setStep('cv', 1); scrollTo(0, 0); };
 
 function renderCv() {
   if (!S.cv) return;
@@ -1329,13 +1814,14 @@ function renderCv() {
 }
 
 const fileBase = () => ((S.cv && S.cv.name) ? S.cv.name.trim() : 'My') + ' CV';
-async function download(kind, btn) {
-  if (!S.cv) return;
+async function download(kind, btn, cvIn, suffix) {
+  const cv = cvIn || S.cv;
+  if (!cv) return;
   btn.disabled = true;
   try {
-    const blob = kind === 'docx' ? await CVExport.docx(S.cv) : await CVExport.pdf(S.cv);
-    if (kind === 'pdf') { const pic = CVExport.norm(S.cv).dir === 'rtl' || !CVExport.latinOnly(JSON.stringify(S.cv)); $('dlNote').textContent = T('pdfPicNote'); $('dlNote').hidden = !pic; }
-    const ok = await Engine.save(fileBase() + '.' + kind, blob);
+    const blob = kind === 'docx' ? await CVExport.docx(cv) : await CVExport.pdf(cv);
+    if (kind === 'pdf' && !cvIn) { const pic = CVExport.norm(cv).dir === 'rtl' || !CVExport.latinOnly(JSON.stringify(cv)); $('dlNote').textContent = T('pdfPicNote'); $('dlNote').hidden = !pic; }
+    const ok = await Engine.save(fileBase() + (suffix ? ' (' + suffix + ')' : '') + '.' + kind, blob);
     toast(ok ? T('saved') : T('declined'));
   } catch (e) { console.error(e); toast(T('errPdf')); }
   btn.disabled = false;
@@ -1363,12 +1849,13 @@ async function sendChat() {
   try {
     const r = await Engine.ask('revise', { cv: CVExport.norm(S.cv), request: text, history: history.filter(m => !m.wait), language: langOf('cv'), target: $('cvTarget').value.trim(), uiLang: S.lang });
     S.chat.pop();
-    if (r && r.cv && (r.cv.name !== undefined || r.cv.experience)) { S.cv = r.cv; S.scratch = false; S.li = null; }
+    if (r && r.cv && (r.cv.name !== undefined || r.cv.experience)) { S.cv = r.cv; S.scratch = false; S.li = null; S.alt = {}; }
     S.chat.push({ role: 'ai', text: (r && r.reply) || T('chatDone') });
     persist(); renderCv(); if (S.view === 'edit') buildEditor();
   } catch (e) {
     console.error(e); S.chat.pop();
-    S.chat.push({ role: 'ai', text: e && e.code === 'limit' ? (e.message || T('chatErr')) : T('chatErr') });
+    if (e && e.code === 'cancel') { S.chat.pop(); $('chatIn').value = text; renderChat(); go.disabled = false; $('chatIn').disabled = false; sendChat.busy = false; return; }
+    S.chat.push({ role: 'ai', text: e && ['limit', 'paused', 'off'].includes(e.code) ? (e.message || T('chatErr')) : T('chatErr') });
   }
   renderChat(); persist();
   go.disabled = false; $('chatIn').disabled = false; sendChat.busy = false;
@@ -1376,12 +1863,70 @@ async function sendChat() {
 $('chatGo').onclick = sendChat;
 $('chatIn').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); sendChat(); } });
 
+/* ---------- make it stronger: confirm suggested skills, languages, answers ---------- */
+const LEVELS = ['Native', 'Fluent', 'Professional', 'Intermediate', 'Basic'];
+function renderBoost() {
+  const box = $('boostCard'), g = (S.cv && S.cv.suggest) || {};
+  const tech = (g.technical || []).filter(Boolean), soft = (g.soft || []).filter(Boolean), qs = (g.questions || []).filter(q => q && q.text);
+  const noLang = !!g.languages_missing || !(S.cv && (S.cv.languages || []).length);
+  if (S.boostDone || S.scratch || !S.cv || (!tech.length && !soft.length && !qs.length && !noLang)) { box.hidden = true; $('cvOut').classList.remove('asking'); return; }
+  const chips = (arr, k) => `<div class="bchips">${arr.map((x, i) => `<label class="bchip"><input type="checkbox" data-k="${k}" value="${esc(x)}"><span>${esc(x)}</span></label>`).join('')}</div>`;
+  const langRow = i => `<div class="blang"><input data-lang="${i}" placeholder="${esc(T('boostLangPh'))}" dir="auto"><select data-level="${i}">${LEVELS.map(l => `<option>${l}</option>`).join('')}</select></div>`;
+  let h = `<h3>${esc(T('boostT'))}</h3><p class="chatsub">${esc(T('boostSub'))}</p>`;
+  if (tech.length) h += `<h4>${esc(T('boostTech'))}</h4>` + chips(tech, 'tech');
+  if (soft.length) h += `<h4>${esc(T('boostSoft'))}</h4>` + chips(soft, 'soft');
+  if (noLang) h += `<h4>${esc(T('boostLang'))}</h4>` + langRow(0) + langRow(1);
+  if (qs.length) h += `<h4>${esc(T('boostQ'))}</h4>` + qs.slice(0, 4).map((q, i) => `<label class="bq"><span>${esc(q.text)}</span><input data-q="${i}" dir="auto"></label>`).join('');
+  h += `<div class="bbtns"><button class="btn txt" type="button" id="boostSkip">${esc(T('boostSkip'))}</button><button class="btn ink" type="button" id="boostGo">${esc(T('boostGo'))}</button></div>`;
+  box.innerHTML = h; box.hidden = false; $('cvOut').classList.add('asking');
+  $('boostSkip').onclick = () => { S.boostDone = true; persist(); renderBoost(); };
+  $('boostGo').onclick = async () => {
+    const pick = k => [...box.querySelectorAll(`input[data-k="${k}"]:checked`)].map(i => i.value);
+    const langs = [0, 1].map(i => { const n = box.querySelector(`[data-lang="${i}"]`); return n && n.value.trim() ? n.value.trim() + ': ' + box.querySelector(`[data-level="${i}"]`).value : ''; }).filter(Boolean);
+    const ans = qs.slice(0, 4).map((q, i) => { const v = (box.querySelector(`[data-q="${i}"]`) || {}).value; return v && v.trim() ? `Q: ${q.text}\nA: ${v.trim()}` : ''; }).filter(Boolean);
+    const parts = [];
+    if (pick('tech').length) parts.push('Add these technical skills the candidate confirmed: ' + pick('tech').join(', ') + '.');
+    if (pick('soft').length) parts.push('Add these interpersonal skills the candidate confirmed: ' + pick('soft').join(', ') + '.');
+    if (langs.length) parts.push('Add a Languages section with: ' + langs.join('; ') + '.');
+    if (ans.length) parts.push('Use these answers from the candidate to strengthen the CV (numbers, dates, links):\n' + ans.join('\n'));
+    if (!parts.length) { S.boostDone = true; persist(); renderBoost(); return; }
+    const b = $('boostGo'); b.disabled = true; b.textContent = T('boostWait');
+    try {
+      const r = await Engine.ask('revise', { cv: CVExport.norm(S.cv), request: parts.join('\n'), history: [], language: langOf('cv'), target: $('cvTarget').value.trim(), uiLang: S.lang });
+      if (r && r.cv) { S.cv = r.cv; S.li = null; S.alt = {}; }
+      S.boostDone = true; S.chat.push({ role: 'ai', text: (r && r.reply) || T('boostDone') }); persist();
+      renderCv(); renderChat(); renderBoost(); renderAlt(); if (S.view === 'edit') buildEditor();
+    } catch (e) { console.error(e); if (!e || e.code !== 'cancel') toast(e && e.message && ['limit', 'paused', 'off'].includes(e.code) ? e.message : T('errAi')); b.disabled = false; b.textContent = T('boostGo'); }
+  };
+}
+
+/* ---------- extra copy in Arabic or French (the main CV stays English) ---------- */
+const ALT = { Arabic: 'altAr', French: 'altFr' };
+function renderAlt() {
+  const box = $('altCard'); if (!S.cv || S.scratch) { box.hidden = true; return; }
+  box.hidden = false;
+  box.innerHTML = `<h3>${esc(T('altT'))}</h3><p class="chatsub">${esc(T('altSub'))}</p>` + Object.keys(ALT).map(l => S.alt[l]
+    ? `<div class="altrow"><b>${esc(T(ALT[l]))}</b><button class="btn line sm" type="button" data-alt="${l}" data-kind="docx">Word</button><button class="btn line sm" type="button" data-alt="${l}" data-kind="pdf">PDF</button></div>`
+    : `<button class="btn line altgo" type="button" data-make="${l}">${esc(T(ALT[l]))}</button>`).join('');
+}
+$('altCard').addEventListener('click', async e => {
+  const mk = e.target.closest('[data-make]'), dl = e.target.closest('[data-alt]');
+  if (dl) return download(dl.dataset.kind, dl, S.alt[dl.dataset.alt], dl.dataset.alt);
+  if (!mk || mk.disabled) return;
+  const l = mk.dataset.make; mk.disabled = true; mk.textContent = T('altWait');
+  try {
+    const r = await Engine.ask('revise', { cv: CVExport.norm(S.cv), request: `Translate the whole CV into ${l}, professionally, as a native ${l} CV writer would. Translate every field, the skills, the dates and the section labels. Keep names of people, companies, schools, emails, phone numbers and links as they are. Do not add, remove or change any facts.`, history: [], language: l, target: $('cvTarget').value.trim(), uiLang: S.lang });
+    if (r && r.cv) { S.alt[l] = r.cv; persist(); }
+  } catch (err) { console.error(err); if (!err || err.code !== 'cancel') toast(T('errAi')); }
+  renderAlt();
+});
+
 $('cvImprove').onclick = async () => {
   const b = $('cvImprove'); b.disabled = true; const o = b.textContent; b.textContent = T('phAi');
   try {
     const cv = await Engine.ask('cv', { source: cvAsText(S.cv), language: langOf('cv'), target: $('cvTarget').value.trim(), uiLang: S.lang, mode: S.mode });
-    S.cv = cv; S.chat = []; S.scratch = false; S.liSrc = 'cv'; persist(); showCv('preview');
-  } catch (e) { console.error(e); toast(T('errAi')); }
+    S.cv = cv; S.chat = []; S.boostDone = false; S.alt = {}; S.scratch = false; S.liSrc = 'cv'; persist(); showCv('preview');
+  } catch (e) { console.error(e); if (!e || e.code !== 'cancel') toast(T('errAi')); }
   b.disabled = false; b.textContent = o;
 };
 
@@ -1444,11 +1989,12 @@ function renderRv() {
   if ((R.keywords_missing || []).length) h += `<div class="card"><h3 style="font-size:17px;margin-bottom:10px">${esc(T('kwT'))}</h3><div class="kw">${R.keywords_missing.map(k => `<span>${esc(k)}</span>`).join('')}</div></div>`;
   if ((R.ats_issues || []).filter(Boolean).length) h += `<div class="card notes"><h3>${esc(T('atsIssT'))}</h3><ul>${li(R.ats_issues)}</ul></div>`;
   h += `<div class="rvact">${S.rvSource ? `<button class="btn red" type="button" data-fix="rewrite">${esc(T('fixIt'))}</button><button class="btn ink" type="button" data-fix="format">${esc(T('formatIt'))}</button>` : ''}<button class="btn txt" type="button" data-fix="again">${esc(T('rvAgain'))}</button></div>`;
+  h += `<div class="card rate" data-svc="review">${rateHtml('review')}</div>`;
   $('rvOut').innerHTML = h;
 }
 $('rvOut').addEventListener('click', async e => {
   const f = e.target.dataset.fix; if (!f) return;
-  if (f === 'again') { S.rv = null; S.rvSource = null; persist(); $('rvOut').hidden = true; $('rvStart').hidden = false; return; }
+  if (f === 'again') { S.rv = null; S.rvSource = null; persist(); $('rvOut').hidden = true; $('rvStart').hidden = false; setStep('rv', 1); scrollTo(0, 0); return; }
   setMode(f); setTab('cv');
   $('cvOut').hidden = true; $('cvStart').hidden = false; $('cvErr').hidden = true;
   $('cvStart').scrollIntoView({ block: 'start' });
@@ -1456,7 +2002,7 @@ $('rvOut').addEventListener('click', async e => {
   try {
     const src = S.rvSource;
     const cv = await Engine.ask('cv', { source: src.text, images: src.images, language: langOf('cv'), target: $('rvTarget').value.trim() || $('cvTarget').value.trim(), uiLang: S.lang, mode: f });
-    S.cv = cv; S.chat = []; S.scratch = false; S.li = null; S.liSrc = 'cv'; persist(); busy('cv', false); showCv('preview');
+    S.cv = cv; S.chat = []; S.boostDone = false; S.alt = {}; S.scratch = false; S.li = null; S.liSrc = 'cv'; persist(); busy('cv', false); showCv('preview');
     $('cvOut').scrollIntoView({ block: 'start' });
   } catch (err) { fail('cv', err); }
 });
@@ -1467,6 +2013,13 @@ $('liGo').onclick = async () => {
   try {
     const s = await getSource('li');
     if (!s.text && !(s.images && s.images.length)) { const el = $('liErr'); el.textContent = T('needSrc'); el.hidden = false; return; }
+    if (S.liSrc === 'paste' && !(s.images && s.images.length) && (s.text || '').trim().length < 600 && !S.liShortOk) {
+      const el = $('liErr'); el.innerHTML = `${esc(T('liShort'))}<span class="shortbtns"><button class="btn ink sm" type="button" id="liUpCv">${esc(T('liUpCv'))}</button><button class="btn line sm" type="button" id="liGoOn">${esc(T('liGoOn'))}</button></span>`; el.hidden = false;
+      $('liUpCv').onclick = () => { setLiSrc(S.cv ? 'cv' : 'upload'); setStep('li', 1); };
+      $('liGoOn').onclick = () => { el.hidden = true; S.liShortOk = true; $('liGo').click(); };
+      return;
+    }
+    S.liShortOk = false;
     busy('li', true, 'phLi');
     S.li = await Engine.ask('linkedin', { source: s.text, images: s.images, language: langOf('li'), target: $('liTarget').value.trim(), uiLang: S.lang });
     persist(); busy('li', false);
@@ -1474,7 +2027,7 @@ $('liGo').onclick = async () => {
     $('liOut').scrollIntoView({ block: 'start' });
   } catch (e) { fail('li', e); }
 };
-$('liRestart').onclick = () => { S.li = null; persist(); $('liOut').hidden = true; $('liStart').hidden = false; };
+$('liRestart').onclick = () => { S.li = null; persist(); $('liOut').hidden = true; $('liStart').hidden = false; setStep('li', 1); scrollTo(0, 0); };
 
 const LIMITS = { headline: 220, about: 2600, banner: 0 };
 function liText(k) {
@@ -1509,7 +2062,76 @@ function renderLi() {
   renderLiHelp();
   const tips = (L.tips || []).filter(Boolean);
   $('liTipsCard').hidden = !tips.length; $('liTips').innerHTML = tips.map(t => `<li>${esc(t)}</li>`).join('');
+  renderRate($('rateLi'));
+  renderLiAll();
+  initBanner();
 }
+
+/* ---------- every LinkedIn section as its own card with Copy ---------- */
+const LI_COPY = {};
+function renderLiAll() {
+  const L = S.li || {}, LT = T('li'), cards = [];
+  const card = (title, body, btns, cnt) => `<div class="card licard"><h4>${esc(title)}</h4>${body}${cnt || ''}<div class="licbtns">${btns.join('')}</div></div>`;
+  const cbtn = (k, txt, label, cls = 'ink') => { LI_COPY[k] = txt; return txt ? `<button class="btn ${cls} sm" type="button" data-lcopy="${k}">${esc(label || T('copy'))}</button>` : ''; };
+  const cnt = (t, lim) => lim ? `<p class="cnt${t.length > lim ? ' over' : ''}" dir="ltr">${t.length} / ${lim}</p>` : '';
+  if (L.headline) cards.push(card(LT.headline[0], `<pre dir="auto">${esc(L.headline)}</pre>`, [cbtn('headline', L.headline)], cnt(L.headline, 220)));
+  if (L.about) cards.push(card(LT.about[0], `<pre class="long" dir="auto">${esc(L.about)}</pre>`, [cbtn('about', L.about)], cnt(L.about, 2600)));
+  (L.experience || []).forEach((e, i) => {
+    const head = [e.title, e.company].filter(Boolean).join(' · ');
+    cards.push(card(LT.experience[0] + ' · ' + (head || i + 1), `<p class="lidates" dir="auto">${esc(e.dates || '')}</p><pre dir="auto">${esc(e.description || '')}</pre>`, [cbtn('ex' + i + 't', e.title || '', T('liCopyTitle'), 'line'), cbtn('ex' + i + 'd', e.description || '', T('liCopyDesc'))], cnt(e.description || '', 2000)));
+  });
+  const top = (L.top_skills || []).filter(Boolean), all = top.concat((L.skills || []).filter(s => s && !top.includes(s)));
+  if (all.length) cards.push(card(LT.skills[0], `<p class="lisub">${esc(T('liTop'))}</p><div class="chips">${top.map(s => `<span class="top">${esc(s)}</span>`).join('')}</div><p class="lisub">${esc(T('liSkillsAll'))}</p><div class="chips">${all.slice(top.length).map(s => `<span>${esc(s)}</span>`).join('')}</div>`, [cbtn('top', top.join(', '), T('liTop'), 'line'), cbtn('skills', all.join(', '), T('liSkillsAll'))]));
+  if ((L.open_to || []).length) cards.push(card(LT.open[0], `<pre dir="auto">${esc(L.open_to.join('\n'))}</pre>`, [cbtn('open', L.open_to.join('\n'))]));
+  if ((L.featured || []).length) cards.push(card(LT.featured[0], `<pre dir="auto">${esc(L.featured.map(x => '• ' + x).join('\n'))}</pre>`, [cbtn('featured', L.featured.map(x => '• ' + x).join('\n'))]));
+  if (L.custom_url) cards.push(card(LT.url[0], `<pre dir="auto">linkedin.com/in/${esc(L.custom_url)}</pre>`, [cbtn('url', L.custom_url)]));
+  $('liAll').innerHTML = cards.join('');
+}
+$('liAll').addEventListener('click', e => { const b = e.target.closest('[data-lcopy]'); if (b) copy(LI_COPY[b.dataset.lcopy] || '', b); });
+
+/* ---------- LinkedIn cover image, drawn here and downloaded as JPG ---------- */
+const BN = {
+  navy: { bg: ['#0F1A33', '#1F2A44'], l1: '#FFFFFF', l2: '#D9C9A3', acc: '#B8955A', lines: 'rgba(216,196,150,.13)' },
+  ivory: { bg: ['#F7F3EA', '#EDE6D6'], l1: '#1F2A44', l2: '#5A6275', acc: '#A07C3F', lines: 'rgba(31,42,68,.08)' },
+  slate: { bg: ['#2B3340', '#3D4757'], l1: '#FFFFFF', l2: '#C8D0DC', acc: '#8FB3C9', lines: 'rgba(255,255,255,.08)' }
+};
+function bnDefaults() {
+  const L = S.li || {}; const hl = (L.headline || '').split('|').map(x => x.trim()).filter(Boolean);
+  return [L.banner || hl[0] || '', L.banner_sub || hl.slice(1, 3).join(' · ')];
+}
+function initBanner() {
+  if (S.bnFor !== S.li) { const [a, b] = bnDefaults(); $('bnL1').value = a; $('bnL2').value = b; S.bnFor = S.li; }
+  S.bnStyle = S.bnStyle || 'navy';
+  document.querySelectorAll('#bnStyle button').forEach(b => b.classList.toggle('on', b.dataset.s === S.bnStyle));
+  drawBanner();
+}
+function fitText(ctx, text, max, size, weight, fam) {
+  let s = size; do { ctx.font = `${weight} ${s}px ${fam}`; if (ctx.measureText(text).width <= max) break; s -= 2; } while (s > 18);
+  return s;
+}
+async function drawBanner() {
+  const c = $('bnCanvas'), ctx = c.getContext('2d'), st = BN[S.bnStyle] || BN.navy, W = 1584, H = 396;
+  const fam = '"AlexLatin", Carlito, Calibri, "IBM Plex Sans Arabic", sans-serif';
+  try { await Promise.all([document.fonts.load(`700 60px AlexLatin`), document.fonts.load(`400 30px AlexLatin`), document.fonts.load('700 40px Carlito')]); } catch (e) {}
+  const g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, st.bg[0]); g.addColorStop(1, st.bg[1]);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = st.lines; ctx.lineWidth = 1.5;
+  for (let i = -6; i < 22; i++) { ctx.beginPath(); ctx.moveTo(380 + i * 70, H + 20); ctx.lineTo(380 + i * 70 + 260, -20); ctx.stroke(); }
+  ctx.fillStyle = st.acc; ctx.fillRect(W - 112, 104, 6, 188);
+  const l1 = $('bnL1').value.trim(), l2 = $('bnL2').value.trim(), nm = $('bnName').checked ? ((S.li && S.li.name) || '').trim() : '';
+  const R = W - 140, maxW = 820; let y = nm ? 150 : 178;
+  ctx.textAlign = 'right'; ctx.textBaseline = 'alphabetic';
+  if (nm) { ctx.fillStyle = st.l2; ctx.font = `600 26px ${fam}`; ctx.fillText(nm.toUpperCase().split('').join(String.fromCharCode(8202)), R, y - 2); y += 70; }
+  if (l1) { const s = fitText(ctx, l1, maxW, 62, 700, fam); ctx.fillStyle = st.l1; ctx.fillText(l1, R, y); y += Math.round(s * .45) + 30; }
+  if (l2) { fitText(ctx, l2, maxW, 32, 400, fam); ctx.fillStyle = st.l2; ctx.fillText(l2, R, y + 8); }
+}
+document.querySelectorAll('#bnStyle button').forEach(b => b.onclick = () => { S.bnStyle = b.dataset.s; initBanner(); });
+['bnL1', 'bnL2'].forEach(id => $(id).addEventListener('input', drawBanner));
+$('bnName').addEventListener('change', drawBanner);
+$('bnDl').onclick = async () => {
+  await drawBanner();
+  $('bnCanvas').toBlob(async b => { const nm = ((S.li && S.li.name) || 'My').trim(); const ok = await Engine.save(nm + ' LinkedIn cover.jpg', b); toast(ok ? T('saved') : T('declined')); }, 'image/jpeg', 0.95);
+};
 function renderLiHelp() {
   const k = S.liSel, [title, why] = T('li')[k];
   let h = `<h3>${esc(title)}</h3><p class="why">${esc(why)}</p>`;
@@ -1531,24 +2153,67 @@ $('liHelp').addEventListener('click', e => {
   copy(txt, e.target);
 });
 
-/* ---------- share ---------- */
-const PLANNED = 'https://heshamibrahimm10-maker.github.io/cv/';
-const shareUrl = () => SETTINGS.SHARE_URL || (/github\.io$/.test(location.hostname) ? location.origin + location.pathname : PLANNED);
-function renderShare() {
-  $('shareUrl').value = shareUrl();
-  $('msgs').innerHTML = T('msgs').map(([n, m], i) => `<div class="msg" dir="${/[\u0600-\u06FF]/.test(m) ? 'rtl' : 'ltr'}"><b>${esc(n)}</b><p>${m.split('{link}').map(esc).join(`<bdi dir="ltr">${esc(shareUrl())}</bdi>`)}</p><button class="btn paper" type="button" data-m="${i}">${esc(T('copy'))}</button></div>`).join('');
+
+
+/* ---------- friendly AI assistant (slides in once per visit) ---------- */
+const BOT = [];
+function botRender(typing) {
+  const log = $('botLog');
+  log.innerHTML = BOT.map(m => `<div class="bm ${m.role}"><p dir="auto">${esc(m.text).replace(/\n/g, '<br>')}</p></div>`).join('') + (typing ? '<div class="bm ai typing"><p><i></i><i></i><i></i></p></div>' : '');
+  log.scrollTop = log.scrollHeight;
+  $('botQs').innerHTML = BOT.filter(m => m.role === 'user').length ? '' : T('botQs').map(q => `<button type="button" class="cchip">${esc(q)}</button>`).join('');
 }
-$('copyUrl').onclick = e => copy(shareUrl(), e.currentTarget);
-$('msgs').addEventListener('click', e => { const i = e.target.dataset.m; if (i == null) return; copy(T('msgs')[+i][1].replace('{link}', shareUrl()), e.target); });
+function botOpen() {
+  $('botHi').hidden = true; $('botPanel').hidden = false; $('bot').classList.add('open');
+  if (!BOT.length) BOT.push({ role: 'ai', text: T('botWelcome') });
+  botRender(); setTimeout(() => $('botIn').focus({ preventScroll: true }), 120);
+}
+function botClose() { $('botPanel').hidden = true; $('bot').classList.remove('open'); $('botFab').focus({ preventScroll: true }); }
+async function botSend(text) {
+  text = (text || '').trim(); if (!text || $('botGo').disabled) return;
+  const history = BOT.slice(-8).map(m => ({ role: m.role === 'user' ? 'user' : 'ai', text: m.text }));
+  BOT.push({ role: 'user', text }); $('botIn').value = ''; $('botGo').disabled = true; botRender(true);
+  try {
+    const page = document.body.classList.contains('inflow') ? T(SVC[S.tab]) : 'home page';
+    const r = await Engine.ask('chat', { request: text, history, uiLang: S.lang, page });
+    BOT.push({ role: 'ai', text: (r && r.reply) || T('botErr') });
+  } catch (e) { console.error(e); BOT.push({ role: 'ai', text: e && e.message && ['limit', 'paused', 'off'].includes(e.code) ? e.message : T('botErr') }); }
+  $('botGo').disabled = false; botRender();
+}
+$('botFab').onclick = () => $('botPanel').hidden ? botOpen() : botClose();
+$('botHiGo').onclick = botOpen;
+$('botHiNo').onclick = $('botHiX').onclick = () => { $('botHi').hidden = true; };
+$('botX').onclick = botClose;
+$('botForm').onsubmit = e => { e.preventDefault(); botSend($('botIn').value); };
+$('botQs').addEventListener('click', e => { const b = e.target.closest('.cchip'); if (b) botSend(b.textContent); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !$('botPanel').hidden) botClose(); });
+setTimeout(() => {
+  try { if (sessionStorage.getItem('mg.bot')) return; sessionStorage.setItem('mg.bot', '1'); } catch (e) {}
+  if ($('botPanel').hidden) $('botHi').hidden = false;
+}, 2600);
 
 /* ---------- start ---------- */
 setPal(S.pal);
 applyLang();
 setCvSrc('upload'); setRvSrc('upload'); setMode(S.mode);
 setTab(S.tab);
+['cv', 'rv', 'li'].forEach(x => setStep(x, 1));
+if (/^#(cv|rv|li)$/.test(location.hash)) { const f = location.hash.slice(1); try { history.replaceState({ flow: f }, ''); } catch (e) {} enterFlow(f, false); }
 if (S.cv) showCv(S.scratch ? 'edit' : 'preview');
 if (S.li) renderLi();
 if (S.rv) renderRv();
+/* ---------- install as an app ---------- */
+let installEvt = null;
+const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; $('installBtn').hidden = false; });
+window.addEventListener('appinstalled', () => { $('installBtn').hidden = true; installEvt = null; });
+if (isIos && !standalone && !window.claude) $('installBtn').hidden = false;
+$('installBtn').onclick = async () => {
+  if (installEvt) { installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; $('installBtn').hidden = true; return; }
+  if (isIos) { const t = $('toast'); t.textContent = T('installIos'); t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, 7000); }
+};
+if ('serviceWorker' in navigator && location.protocol === 'https:' && !window.claude) navigator.serviceWorker.register('sw.js').catch(() => {});
 hot?.ready?.(() => {});
 Engine.visit();
 }
